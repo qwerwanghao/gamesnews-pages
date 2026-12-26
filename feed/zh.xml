@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>GAMESNEWS &#x2014; &#x7cbe;&#x9009;</title>
+    <link>https://gamesnews.top/zh/</link>
+    <description>&#x6700;&#x65b0; 50 &#x6761; GAMESNEWS &#x7cbe;&#x9009;&#x6458;&#x8981;&#xff0c;&#x4fdd;&#x7559;&#x6807;&#x9898;&#x3001;&#x7ad9;&#x5185;&#x9605;&#x8bfb;&#x4e0e;&#x539f;&#x6587;&#x5165;&#x53e3;&#x3002;</description>
+    <language>zh-CN</language>
+    <atom:link href="https://gamesnews.top/feed/zh.xml" rel="self" type="application/rss+xml"/>
+    <ttl>30</ttl>
+    <generator>GAMESNEWS</generator>
+    <item>
+      <title><![CDATA[《傳說對決》AIC 2026 四強賽 ANK 4：3 力退 FPL 晉級總決賽]]></title>
+      <link>https://gamesnews.top/zh/items/it36cwsjd8ciup3n8p9rr2m2l/</link>
+      <description>&lt;p&gt;&#x300a;&#x50b3;&#x8aaa;&#x5c0d;&#x6c7a;&#x300b;AIC 2026 &#x56db;&#x5f37;&#x52dd;&#x90e8;&#x6c7a;&#x8cfd;&#x65bc;&#x6cf0;&#x570b;&#x66fc;&#x8c37; IMPACT Arena &#x9032;&#x884c;&#xff0c;GCS &#x8cfd;&#x5340;&#x590f;&#x5b63;&#x8cfd;&#x51a0;&#x8ecd; ANK Gaming &#x4ee5; 4&#xff1a;3 &#x64ca;&#x6557;&#x8d8a;&#x5357; AOG &#x8cfd;&#x5340;&#x4ee3;&#x8868; FPT Polytechnic&#xff0c;&#x6649;&#x7d1a; 12 &#x6708; 27 &#x65e5;&#x7684;&#x7e3d;&#x6c7a;&#x8cfd;&#x3002;ANK &#x662f; GCS &#x552f;&#x4e00;&#x633a;&#x9032;&#x56db;&#x5f37;&#x7684;&#x968a;&#x4f0d;&#xff0c;&#x7cfb;&#x5217;&#x8cfd;&#x4e00;&#x5ea6;&#x4ee5; 1&#xff1a;2 &#x843d;&#x5f8c;&#xff0c;&#x7b2c;&#x4e03;&#x5c40;&#x9760;&#x63a8;&#x5854;&#x512a;&#x52e2;&#x8207; 13 &#x5206;&#x9418;&#x6c7a;&#x52dd;&#x5718;&#x6230;&#x5b8c;&#x6210;&#x9006;&#x8f49;&#x3002;&#x843d;&#x6557;&#x7684; FPL &#x5c07;&#x5728; 27 &#x65e5;&#x8207; TEN&#x3001;BRU &#x4e4b;&#x9593;&#x7684;&#x52dd;&#x968a;&#x722d;&#x596a;&#x53e6;&#x4e00;&#x5f35;&#x7e3d;&#x6c7a;&#x8cfd;&#x9580;&#x7968;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://gnn.gamer.com.tw/detail.php?sn=317490&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/it36cwsjd8ciup3n8p9rr2m2l/&quot;&gt;https://gamesnews.top/zh/items/it36cwsjd8ciup3n8p9rr2m2l/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x884c;&#x4e1a;&#x4e0e;&#x8d5b;&#x4e8b;</category>
+      <pubDate>Sat, 26 Dec 2026 10:09:16 GMT</pubDate>
+      <guid isPermaLink="false">it36cwsjd8ciup3n8p9rr2m2l</guid>
+      <author>noreply@localhost (&#x5df4;&#x54c8;&#x59c6;&#x7279; GNN)</author>
+    </item>
+    <item>
+      <title><![CDATA[開發者自製NoExcuse-FG，讓RX 6000以上顯卡解鎖最高6倍FSR補幀]]></title>
+      <link>https://gamesnews.top/zh/items/xuw73aa96k6qq07v8cvjpwhgt/</link>
+      <description>&lt;p&gt;&#x958b;&#x767c;&#x8005; versodv &#x5728; GitHub &#x63a8;&#x51fa; NoExcuse-FG&#xff0c;&#x8b93; Radeon RX 6000 &#x4ee5;&#x5f8c;&#x7684;&#x986f;&#x5361;&#x5728;&#x652f;&#x63f4; DirectX 12 &#x8207;&#x539f;&#x751f; FSR 3.1+ &#x5e40;&#x751f;&#x6210;&#x7684;&#x904a;&#x6232;&#x4e2d;&#x7372;&#x5f97; 2 &#x81f3; 6 &#x500d;&#x8207;&#x81ea;&#x52d5;&#x88dc;&#x5e40;&#x500d;&#x7387;&#x3002;&#x5de5;&#x5177;&#x514d;&#x7834;&#x89e3;&#x3001;&#x514d;&#x984d;&#x5916;&#x6a21;&#x7d44;&#xff0c;&#x57f7;&#x884c; install_game.bat &#x5f8c;&#x6309; Home &#x5373;&#x53ef;&#x8abf;&#x6574;&#x500d;&#x7387;&#x3001;VRR &#x9396;&#x5e40;&#x8207; Anti-Lag 2&#xff0c;&#x4e26;&#x53ef;&#x4e00;&#x9375;&#x9084;&#x539f;&#x3002;&#x958b;&#x767c;&#x8005;&#x5be6;&#x6e2c; RX 7800 XT &#x5728;&#x300a;&#x96fb;&#x99ad;&#x53db;&#x5ba2; 2077&#x300b;1440P &#x4e0b; 6 &#x500d;&#x6a21;&#x5f0f;&#x7531; 43 FPS &#x5347;&#x81f3; 259 FPS&#xff0c;&#x4f46;&#x975e; RX 9000 &#x986f;&#x5361;&#x53ef;&#x80fd;&#x9700;&#x91cd;&#x8dd1;&#x8457;&#x8272;&#x5668;&#xff0c;&#x4e14;&#x5efa;&#x8b70;&#x53ea;&#x7528;&#x65bc;&#x55ae;&#x6a5f;&#x904a;&#x6232;&#x4ee5;&#x514d;&#x89f8;&#x767c;&#x53cd;&#x4f5c;&#x5f0a;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.4gamers.com.tw/news/detail/84210/github-project-let-amd-gpu-mfg-6x&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/xuw73aa96k6qq07v8cvjpwhgt/&quot;&gt;https://gamesnews.top/zh/items/xuw73aa96k6qq07v8cvjpwhgt/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x884c;&#x4e1a;&#x4e0e;&#x8d5b;&#x4e8b;</category>
+      <pubDate>Sat, 26 Dec 2026 05:03:05 GMT</pubDate>
+      <guid isPermaLink="false">xuw73aa96k6qq07v8cvjpwhgt</guid>
+      <author>noreply@localhost (4Gamers)</author>
+    </item>
+    <item>
+      <title><![CDATA[Epic Games Store限免《The Seven Enchantments》，领取后永久保留]]></title>
+      <link>https://gamesnews.top/zh/items/nj06d6ko0351ha6z1wzocqusm/</link>
+      <description>&lt;p&gt;Epic Games Store&#x5f00;&#x653e;&#x9650;&#x65f6;&#x514d;&#x8d39;&#x9886;&#x53d6;&#x7b2c;&#x4e00;&#x4eba;&#x79f0;&#x5fc3;&#x7406;&#x6050;&#x6016;&#x6e38;&#x620f;&#x300a;The Seven Enchantments&#x300b;&#xff0c;&#x7531;Revolt Entertainment&#x5f00;&#x53d1;&#xff0c;&#x6d3b;&#x52a8;&#x81f3;&#x53f0;&#x6e7e;&#x65f6;&#x95f4;2026&#x5e74;12&#x6708;30&#x65e5;&#x51cc;&#x6668;4:02&#x622a;&#x6b62;&#xff0c;&#x9886;&#x53d6;&#x540e;&#x53ef;&#x6c38;&#x4e45;&#x4fdd;&#x7559;&#x3002;&#x73a9;&#x5bb6;&#x626e;&#x6f14;&#x5192;&#x724c;&#x9a71;&#x9b54;&#x795e;&#x7236;&#xff0c;&#x5728;19&#x4e16;&#x7eaa;&#x4e1c;&#x6b27;&#x6751;&#x5e84;&#x8c03;&#x67e5;&#x4e03;&#x540d;&#x53d7;&#x8bc5;&#x5492;&#x5c45;&#x6c11;&#x4e0e;&#x4e03;&#x5b97;&#x7f6a;&#x7684;&#x79d8;&#x5bc6;&#xff0c;&#x767d;&#x5929;&#x63a2;&#x7d22;&#x641c;&#x96c6;&#x9053;&#x5177;&#xff0c;&#x591c;&#x665a;&#x8eb2;&#x907f;&#x68ee;&#x6797;&#x7cbe;&#x602a;Leshy&#x4e0e;Wendigo&#x8ffd;&#x730e;&#xff0c;&#x6e38;&#x620f;&#x8bbe;&#x6709;&#x591a;&#x7ed3;&#x5c40;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.4gamers.com.tw/news/detail/84209/epic-free-the-seven-enchantments-folk-horror-survival-game&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/nj06d6ko0351ha6z1wzocqusm/&quot;&gt;https://gamesnews.top/zh/items/nj06d6ko0351ha6z1wzocqusm/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x4f18;&#x60e0;&#x4e0e;&#x8ba2;&#x9605;</category>
+      <pubDate>Sat, 26 Dec 2026 02:06:39 GMT</pubDate>
+      <guid isPermaLink="false">nj06d6ko0351ha6z1wzocqusm</guid>
+      <author>noreply@localhost (4Gamers)</author>
+    </item>
+    <item>
+      <title><![CDATA[IGN专访《巫师4》开发者：辛特拉与柯维尔、天球交汇与猞猁学派]]></title>
+      <link>https://gamesnews.top/zh/items/iv0a92fyhg5a16s57uy7g7bu4/</link>
+      <description>&lt;p&gt;IGN &#x91c7;&#x8bbf;&#x300a;&#x5deb;&#x5e08;4&#x300b;&#x6e38;&#x620f;&#x603b;&#x76d1; Sebastian Kalemba &#x7b49;&#x5f00;&#x53d1;&#x8005;&#xff0c;&#x89e3;&#x8bfb;&#x65b0;&#x9884;&#x544a;&#x7247;&#x3002;&#x8f9b;&#x7279;&#x62c9;&#x4e0e;&#x67ef;&#x7ef4;&#x5c14;&#x662f;&#x4e24;&#x5927;&#x5f00;&#x653e;&#x4e16;&#x754c;&#x4e2d;&#x5fc3;&#x533a;&#x57df;&#xff0c;&#x677e;&#x9f20;&#x515a;&#x6307;&#x6325;&#x5b98;&#x4f0a;&#x6b27;&#x83f2;&#x65af;&#x56de;&#x5f52;&#xff0c;&#x5929;&#x7403;&#x4ea4;&#x6c47;&#x518d;&#x5ea6;&#x903c;&#x8fd1;&#x5f15;&#x53d1;&#x5404;&#x5730;&#x5f02;&#x53d8;&#x3002;&#x5e0c;&#x91cc;&#x5728;&#x6770;&#x6d1b;&#x7279;&#x6307;&#x5f15;&#x4e0b;&#x9009;&#x62e9;&#x731e;&#x7301;&#x5b66;&#x6d3e;&#x5fbd;&#x7ae0;&#xff0c;&#x72ee;&#x9e6b;&#x5b66;&#x6d3e;&#x730e;&#x9b54;&#x4eba;&#x8d5e;&#x6069;&#x767b;&#x573a;&#xff0c;&#x5b66;&#x6d3e;&#x8bbe;&#x5b9a;&#x5c06;&#x6bd4;&#x524d;&#x4f5c;&#x66f4;&#x91cd;&#x8981;&#x3002;&#x9884;&#x544a;&#x7247;&#x4ee5; UE5 &#x9884;&#x6e32;&#x67d3;&#xff0c;&#x7d20;&#x6750;&#x53d6;&#x81ea;&#x6e38;&#x620f;&#x672c;&#x4f53;&#xff0c;&#x6e38;&#x620f;&#x5b9a;&#x4e8e; 2028 &#x5e74;&#x53d1;&#x552e;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.ign.com.cn/the-witcher-4-polaris/64931/ignwu-shi-4-kai-fa-zhe-fang-tan-jun-zhu-guai-wu-yu-bian-zhi-de-niu-nai&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/iv0a92fyhg5a16s57uy7g7bu4/&quot;&gt;https://gamesnews.top/zh/items/iv0a92fyhg5a16s57uy7g7bu4/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x8bc4;&#x6d4b;&#x4e0e;&#x6df1;&#x5ea6;</category>
+      <pubDate>Fri, 25 Dec 2026 23:03:37 GMT</pubDate>
+      <guid isPermaLink="false">iv0a92fyhg5a16s57uy7g7bu4</guid>
+      <author>noreply@localhost (IGN &#x4e2d;&#x56fd;)</author>
+    </item>
+    <item>
+      <title><![CDATA[Epic圣诞神秘限免送出《DEATHLOOP》，仅24小时可领]]></title>
+      <link>https://gamesnews.top/zh/items/cz4848adt7qrguxpmi1la7jwr/</link>
+      <description>&lt;p&gt;Epic Games Store &#x5723;&#x8bde;&#x6bcf;&#x65e5;&#x795e;&#x79d8;&#x9650;&#x514d;&#x4e8e;12&#x6708;26&#x65e5;&#x9001;&#x51fa; Arkane Lyon &#x7684;&#x300a;DEATHLOOP&#x300b;&#xff0c;&#x9886;&#x53d6;&#x7a97;&#x53e3;&#x53ea;&#x6709;24&#x5c0f;&#x65f6;&#xff0c;&#x9886;&#x53d6;&#x540e;&#x53ef;&#x6c38;&#x4e45;&#x4fdd;&#x7559;&#x5728; EGS &#x6536;&#x85cf;&#x5e93;&#x3002;&#x6d3b;&#x52a8;&#x81f3;&#x53f0;&#x6e7e;&#x65f6;&#x95f4;12&#x6708;27&#x65e5;0&#x65f6;&#xff08;&#x7f8e;&#x4e1c;&#x65f6;&#x95f4;12&#x6708;26&#x65e5;11&#x65f6;&#xff09;&#x622a;&#x6b62;&#xff0c;&#x8be5;&#x4f5c;&#x66fe;&#x5728;2025&#x5e74;6&#x6708;&#x5f00;&#x653e;&#x8fc7;&#x4e00;&#x5468;&#x9650;&#x514d;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.4gamers.com.tw/news/detail/84205/deathloop-is-free-to-keep-on-epic-games-store-for-24hr&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/cz4848adt7qrguxpmi1la7jwr/&quot;&gt;https://gamesnews.top/zh/items/cz4848adt7qrguxpmi1la7jwr/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x4f18;&#x60e0;&#x4e0e;&#x8ba2;&#x9605;</category>
+      <pubDate>Fri, 25 Dec 2026 16:58:03 GMT</pubDate>
+      <guid isPermaLink="false">cz4848adt7qrguxpmi1la7jwr</guid>
+      <author>noreply@localhost (4Gamers)</author>
+    </item>
+    <item>
+      <title><![CDATA[GOG限时免费赠送《Memoria》72小时，领取后可永久保留]]></title>
+      <link>https://gamesnews.top/zh/items/qn53zi5f3qs9khqczs8y1f0ot/</link>
+      <description>&lt;p&gt;GOG&#x914d;&#x5408;&#x51ac;&#x5b63;&#x7279;&#x5356;&#x9650;&#x65f6;&#x514d;&#x8d39;&#x8d60;&#x9001;&#x5947;&#x5e7b;&#x70b9;&#x51fb;&#x5192;&#x9669;&#x6e38;&#x620f;&#x300a;Memoria&#x300b;&#xff0c;&#x6d3b;&#x52a8;&#x4ec5;72&#x5c0f;&#x65f6;&#xff0c;&#x73a9;&#x5bb6;&#x5728;&#x671f;&#x9650;&#x5185;&#x5c06;&#x6e38;&#x620f;&#x52a0;&#x5165;&#x8d26;&#x53f7;&#x6536;&#x85cf;&#x5e93;&#x5373;&#x53ef;&#x6c38;&#x4e45;&#x4fdd;&#x7559;&#x3002;&#x6d3b;&#x52a8;&#x5c06;&#x4e8e;&#x53f0;&#x6e7e;&#x65f6;&#x95f4;2026&#x5e74;12&#x6708;28&#x65e5;22:00&#x7ed3;&#x675f;&#x3002;&#x8be5;&#x4f5c;&#x7531;Daedalic Entertainment&#x5f00;&#x53d1;&#xff0c;2013&#x5e74;&#x63a8;&#x51fa;&#xff0c;&#x4ee5;&#x53cc;&#x4e3b;&#x89d2;&#x3001;&#x53cc;&#x65f6;&#x7a7a;&#x53d9;&#x4e8b;&#x8bb2;&#x8ff0;&#x8de8;&#x8d8a;500&#x591a;&#x5e74;&#x7684;&#x6545;&#x4e8b;&#xff0c;&#x5171;8&#x4e2a;&#x7ae0;&#x8282;&#xff0c;GOG&#x7248;&#x672c;&#x4e3a;DRM-Free&#xff0c;&#x53ef;&#x79bb;&#x7ebf;&#x5b89;&#x88c5;&#x6e38;&#x73a9;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.4gamers.com.tw/news/detail/84204/gog-free-memoria-72-hours-fantasy-point-and-click-adventure&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/qn53zi5f3qs9khqczs8y1f0ot/&quot;&gt;https://gamesnews.top/zh/items/qn53zi5f3qs9khqczs8y1f0ot/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x4f18;&#x60e0;&#x4e0e;&#x8ba2;&#x9605;</category>
+      <pubDate>Fri, 25 Dec 2026 16:17:14 GMT</pubDate>
+      <guid isPermaLink="false">qn53zi5f3qs9khqczs8y1f0ot</guid>
+      <author>noreply@localhost (4Gamers)</author>
+    </item>
+    <item>
+      <title><![CDATA[《DEATHLOOP》在 Epic 限时免费领取，截止 12 月 26 日]]></title>
+      <link>https://gamesnews.top/zh/items/tnbdpjrum9zwzkc1vjhy4g0cw/</link>
+      <description>&lt;p&gt;Epic &#x5546;&#x5e97;&#x76ee;&#x524d;&#x6b63;&#x9650;&#x65f6;&#x514d;&#x8d39;&#x8d60;&#x9001;&#x300a;DEATHLOOP&#x300b;&#xff0c;&#x9886;&#x53d6;&#x540e;&#x5373;&#x53ef;&#x6c38;&#x4e45;&#x4fdd;&#x7559;&#xff0c;&#x6d3b;&#x52a8;&#x6301;&#x7eed;&#x5230; 2026 &#x5e74; 12 &#x6708; 26 &#x65e5;&#xff0c;&#x539f;&#x4ef7; 59.99 &#x6b27;&#x5143;&#x3002;&#x8be5;&#x4f5c;&#x7531; Arkane Studios &#x5f00;&#x53d1;&#x3001;Bethesda Softworks &#x53d1;&#x884c;&#xff0c;2021 &#x5e74; 9 &#x6708; 14 &#x65e5;&#x53d1;&#x552e;&#xff0c;Steam &#x8bc4;&#x4ef7;&#x4e3a; 76% &#x597d;&#x8bc4;&#x5e76;&#x83b7; Steam Deck &#x8ba4;&#x8bc1;&#x3002;&#x636e;&#x8be5;&#x7ad9;&#x70b9;&#x8bb0;&#x5f55;&#xff0c;&#x8fd9;&#x5df2;&#x662f;&#x672c;&#x4f5c;&#x7b2c;&#x4e09;&#x6b21;&#x514d;&#x8d39;&#x8d60;&#x9001;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://freetokeep.gg/game/deathloop&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/tnbdpjrum9zwzkc1vjhy4g0cw/&quot;&gt;https://gamesnews.top/zh/items/tnbdpjrum9zwzkc1vjhy4g0cw/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x4f18;&#x60e0;&#x4e0e;&#x8ba2;&#x9605;</category>
+      <pubDate>Fri, 25 Dec 2026 16:05:04 GMT</pubDate>
+      <guid isPermaLink="false">tnbdpjrum9zwzkc1vjhy4g0cw</guid>
+      <author>noreply@localhost (Free To Keep &#xb7; Epic &#x9650;&#x514d;&#x7ebf;&#x7d22;)</author>
+    </item>
+    <item>
+      <title><![CDATA[《惡靈古堡 安魂曲》DLC「史班瑟的迴響」聚焦新兵尖齒 製作人稱克里斯恐無法操作 2027年3月19日推出]]></title>
+      <link>https://gamesnews.top/zh/items/nb27tdpevd1bvrqm9dxyvm3yu/</link>
+      <description>&lt;p&gt;&#x5361;&#x666e;&#x7a7a;&#x88fd;&#x4f5c;&#x4eba;&#x718a;&#x6fa4;&#x96c5;&#x767b;&#x900f;&#x9732;&#xff0c;&#x300a;&#x60e1;&#x9748;&#x53e4;&#x5821; &#x5b89;&#x9b42;&#x66f2;&#x300b;DLC&#x300c;&#x53f2;&#x73ed;&#x745f;&#x7684;&#x8ff4;&#x97ff;&#x300d;&#x63a1;&#x7528;&#x55ae;&#x4e00;&#x4e3b;&#x89d2;&#x8a2d;&#x8a08;&#xff0c;&#x6545;&#x4e8b;&#x805a;&#x7126;&#x7375;&#x72fc;&#x5c0f;&#x968a;&#x5e74;&#x8f15;&#x6210;&#x54e1;&#x5c16;&#x9f52;&#xff0c;&#x73a9;&#x5bb6;&#x6050;&#x6015;&#x6c92;&#x6709;&#x6a5f;&#x6703;&#x64cd;&#x4f5c;&#x514b;&#x91cc;&#x65af;&#x3002;DLC &#x6642;&#x9593;&#x9ede;&#x8a2d;&#x5b9a;&#x5728; 2021 &#x5e74;&#x51ac;&#x5b63;&#x3001;&#x7dca;&#x63a5;&#x300a;&#x60e1;&#x9748;&#x53e4;&#x5821; &#x6751;&#x838a;&#x300b;&#x4e8b;&#x4ef6;&#x4e4b;&#x5f8c;&#xff0c;&#x9810;&#x5b9a; 2027 &#x5e74; 3 &#x6708; 19 &#x65e5;&#x8207;&#x300a;&#x60e1;&#x9748;&#x53e4;&#x5821; &#x5b89;&#x9b42;&#x66f2;&#x300b;&#x9031;&#x5e74;&#x7d00;&#x5ff5;&#x7248;&#x540c;&#x6b65;&#x63a8;&#x51fa;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.4gamers.com.tw/news/detail/84197/resident-evil-requiem-echoes-of-spencer-dlc-canine-chris-redfield-playable-protagonist&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/nb27tdpevd1bvrqm9dxyvm3yu/&quot;&gt;https://gamesnews.top/zh/items/nb27tdpevd1bvrqm9dxyvm3yu/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x7248;&#x672c;&#x66f4;&#x65b0;&#x4e0e; DLC</category>
+      <pubDate>Fri, 25 Dec 2026 03:00:00 GMT</pubDate>
+      <guid isPermaLink="false">nb27tdpevd1bvrqm9dxyvm3yu</guid>
+      <author>noreply@localhost (4Gamers)</author>
+    </item>
+    <item>
+      <title><![CDATA[《流放之路2》评测：六幕战役与深度构筑获评现代动作 RPG 巅峰]]></title>
+      <link>https://gamesnews.top/zh/items/izpck6jjsnfs6qtf7f617wjyu/</link>
+      <description>&lt;p&gt;PC Gamer &#x8bc4;&#x6d4b;&#x79f0;&#x300a;&#x6d41;&#x653e;&#x4e4b;&#x8def;2&#x300b;&#x6b63;&#x5f0f;&#x7248;&#x662f;&#x53f2;&#x4e0a;&#x6700;&#x4f1f;&#x5927;&#x7684;&#x52a8;&#x4f5c; RPG&#xff0c;&#x4f9d;&#x636e;&#x662f;&#x516d;&#x5e55;&#x6218;&#x5f79;&#x7684;&#x53d9;&#x4e8b;&#x8282;&#x594f;&#x4e0e; 200 &#x591a;&#x4e2a;&#x6280;&#x80fd;&#x5e26;&#x6765;&#x7684;&#x6784;&#x7b51;&#x6df1;&#x5ea6;&#x3002;&#x4f5c;&#x8005;&#x63d0;&#x5230;&#x81ea;&#x5df1;&#x7d2f;&#x8ba1;&#x6e38;&#x73a9;&#x8d85;&#x8fc7; 900 &#x5c0f;&#x65f6;&#xff0c;&#x8ba4;&#x4e3a;&#x7ffb;&#x6eda;&#x4e0e;&#x6218;&#x672f;&#x51b3;&#x7b56;&#x548c;&#x5f3a;&#x529b;&#x88c5;&#x5907;&#x540c;&#x6837;&#x5173;&#x952e;&#x3002;&#x8be5;&#x4f5c;&#x7531; Grinding Gear Games &#x5f00;&#x53d1;&#xff0c;&#x514d;&#x8d39;&#x6e38;&#x73a9;&#xff0c;2026 &#x5e74; 12 &#x6708; 11 &#x65e5;&#x63a8;&#x51fa;&#x6b63;&#x5f0f;&#x7248;&#x5e76;&#x901a;&#x8fc7; Steam Deck Verified&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.pcgamer.com/games/rpg/path-of-exile-2-review/&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/izpck6jjsnfs6qtf7f617wjyu/&quot;&gt;https://gamesnews.top/zh/items/izpck6jjsnfs6qtf7f617wjyu/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x8bc4;&#x6d4b;&#x4e0e;&#x6df1;&#x5ea6;</category>
+      <pubDate>Thu, 24 Dec 2026 18:03:33 GMT</pubDate>
+      <guid isPermaLink="false">izpck6jjsnfs6qtf7f617wjyu</guid>
+      <author>noreply@localhost (PC Gamer)</author>
+    </item>
+    <item>
+      <title><![CDATA[Epic Games Store 24 小时限免《星之海：暮光版》，领取后可永久保留]]></title>
+      <link>https://gamesnews.top/zh/items/iw6avjte7lezcw3o52cgvptkr/</link>
+      <description>&lt;p&gt;Epic Games Store &#x4e8e; 12 &#x6708; 25 &#x65e5;&#x5f00;&#x542f;&#x6bcf;&#x65e5;&#x795e;&#x79d8;&#x9650;&#x514d;&#xff0c;&#x9001;&#x51fa; Sabotage Studio &#x7684;&#x300a;&#x661f;&#x4e4b;&#x6d77;&#xff1a;&#x66ae;&#x5149;&#x7248;&#x300b;&#xff0c;&#x9650;&#x65f6; 24 &#x5c0f;&#x65f6;&#x4e14;&#x9886;&#x53d6;&#x540e;&#x53ef;&#x6c38;&#x4e45;&#x4fdd;&#x7559;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.4gamers.com.tw/news/detail/84196/sea-of-stars-sunset-edition-is-free-to-keep-on-epic-game-store-for-24hr&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/iw6avjte7lezcw3o52cgvptkr/&quot;&gt;https://gamesnews.top/zh/items/iw6avjte7lezcw3o52cgvptkr/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x4f18;&#x60e0;&#x4e0e;&#x8ba2;&#x9605;</category>
+      <pubDate>Thu, 24 Dec 2026 16:38:53 GMT</pubDate>
+      <guid isPermaLink="false">iw6avjte7lezcw3o52cgvptkr</guid>
+      <author>noreply@localhost (4Gamers)</author>
+    </item>
+    <item>
+      <title><![CDATA[《The Simpsons: Hit & Run》重制版2027年推出，它会是什么样的重制？]]></title>
+      <link>https://gamesnews.top/zh/items/jcjw7s1qejrc51c3d9c136gr5/</link>
+      <description>&lt;p&gt;&#x300a;The Simpsons: Hit &amp;amp; Run&#x300b;&#x91cd;&#x5236;&#x7248;&#x5df2;&#x5728; The Game Awards &#x5ba3;&#x5e03;&#x5c06;&#x4e8e; 2027 &#x5e74;&#x63a8;&#x51fa;&#xff0c;VGC &#x5206;&#x6790;&#x5b83;&#x4f1a;&#x662f;&#x600e;&#x6837;&#x7684;&#x91cd;&#x5236;&#x3002;&#x6587;&#x7ae0;&#x79f0; Activision &#x7684;&#x524d;&#x540e;&#x5bf9;&#x6bd4;&#x622a;&#x56fe;&#x663e;&#x793a;&#x8fd9;&#x662f;&#x4ece;&#x96f6;&#x91cd;&#x5236;&#x800c;&#x975e;&#x7b80;&#x5355;&#x590d;&#x523b;&#xff0c;&#x5e76;&#x8ba8;&#x8bba; Apu &#x7684;&#x914d;&#x97f3;&#x53bb;&#x7559;&#x3001;&#x65e7;&#x4efb;&#x52a1;&#x662f;&#x5426;&#x7ecf;&#x5f97;&#x8d77;&#x65f6;&#x95f4;&#xff0c;&#x4ee5;&#x53ca; Beenox &#x53ef;&#x80fd;&#x5e26;&#x6765;&#x7684;&#x5185;&#x5bb9;&#x6269;&#x5c55;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/jcjw7s1qejrc51c3d9c136gr5/&quot;&gt;https://gamesnews.top/zh/items/jcjw7s1qejrc51c3d9c136gr5/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x8bc4;&#x6d4b;&#x4e0e;&#x6df1;&#x5ea6;</category>
+      <pubDate>Thu, 24 Dec 2026 14:00:44 GMT</pubDate>
+      <guid isPermaLink="false">jcjw7s1qejrc51c3d9c136gr5</guid>
+      <author>noreply@localhost (Video Games Chronicle)</author>
+    </item>
+    <item>
+      <title><![CDATA[腾讯《虚环》开启「满月回」测试，围绕虚拟主播展开养成与自走棋战斗]]></title>
+      <link>https://gamesnews.top/zh/items/faesjlepvfrvtjm5mj7wn3ty3/</link>
+      <description>&lt;p&gt;&#x89e6;&#x4e50;&#x53d7;&#x9080;&#x53c2;&#x4e0e;&#x817e;&#x8baf;&#x300a;&#x865a;&#x73af;&#x300b;12&#x6708;24&#x65e5;&#x5f00;&#x542f;&#x7684;&#x7b2c;&#x4e8c;&#x8f6e;&#x300c;&#x6ee1;&#x6708;&#x56de;&#x300d;&#x6d4b;&#x8bd5;&#xff0c;&#x4f53;&#x9a8c;&#x865a;&#x62df;&#x4e3b;&#x64ad;&#x517b;&#x6210;&#x4e0e;&#x81ea;&#x8d70;&#x68cb;&#x5f0f;&#x6218;&#x6597;&#x3002;&#x6e38;&#x620f;&#x901a;&#x8fc7;&#x65e5;&#x7a0b;&#x8bad;&#x7ec3;&#x3001;&#x538b;&#x529b;&#x503c;&#x548c;&#x300c;&#x82af;&#x76d2;&#x300d;&#x6280;&#x80fd;&#x6784;&#x7b51;&#x57f9;&#x517b;&#x4e3b;&#x64ad;&#x6218;&#x961f;&#xff0c;&#x5e76;&#x5927;&#x91cf;&#x4f7f;&#x7528;V&#x5708;&#x5185;&#x90e8;&#x6897;&#x3002;&#x6587;&#x7ae0;&#x540c;&#x65f6;&#x8ba8;&#x8bba;&#x975e;&#x7c89;&#x4e1d;&#x73a9;&#x5bb6;&#x7684;&#x7406;&#x89e3;&#x95e8;&#x69db;&#xff0c;&#x4ee5;&#x53ca;&#x865a;&#x62df;&#x4e3b;&#x64ad;&#x73b0;&#x5b9e;&#x53d8;&#x52a8;&#x7ed9;&#x89d2;&#x8272;&#x8fd0;&#x8425;&#x5e26;&#x6765;&#x7684;&#x4e0d;&#x786e;&#x5b9a;&#x6027;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;http://www.chuapp.com/article/291870.html&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/faesjlepvfrvtjm5mj7wn3ty3/&quot;&gt;https://gamesnews.top/zh/items/faesjlepvfrvtjm5mj7wn3ty3/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x8bc4;&#x6d4b;&#x4e0e;&#x6df1;&#x5ea6;</category>
+      <pubDate>Thu, 24 Dec 2026 13:35:00 GMT</pubDate>
+      <guid isPermaLink="false">faesjlepvfrvtjm5mj7wn3ty3</guid>
+      <author>noreply@localhost (&#x89e6;&#x4e50;)</author>
+    </item>
+    <item>
+      <title><![CDATA[《Brotato》Steam 创意工坊页面与 ROM 站 Vimm's Lair 因 AI 恶意软件攻击下架]]></title>
+      <link>https://gamesnews.top/zh/items/bmdqq1pfn4r60lbk7een0drbb/</link>
+      <description>&lt;p&gt;&#x300a;Brotato&#x300b;Steam &#x521b;&#x610f;&#x5de5;&#x574a;&#x9875;&#x9762;&#x4e0e; ROM &#x7f51;&#x7ad9; Vimm&apos;s Lair &#x5728;&#x751f;&#x6210;&#x5f0f; AI &#x76f8;&#x5173;&#x6076;&#x610f;&#x8f6f;&#x4ef6;&#x653b;&#x51fb;&#x540e;&#x4e0b;&#x7ebf;&#x3002;Brotato &#x5f00;&#x53d1;&#x8005;&#x79f0;&#x6076;&#x610f;&#x6a21;&#x7ec4;&#x6570;&#x91cf;&#x5df2;&#x8fbe;&#x4e34;&#x754c;&#x70b9;&#xff0c;&#x9875;&#x9762;&#x5c06;&#x5728;&#x7ecf;&#x7b5b;&#x9009;&#x540e;&#x56de;&#x5f52;&#xff1b;Vimm&apos;s Lair &#x7ba1;&#x7406;&#x5458;&#x79f0;&#x7f51;&#x7ad9;&#x88ab;&#x690d;&#x5165;&#x611f;&#x67d3;&#x6587;&#x4ef6;&#xff0c;&#x5e76;&#x4f7f;&#x7528;&#x4e86;&#x751f;&#x6210;&#x5f0f; AI &#x4ee3;&#x7406;&#xff0c;&#x5efa;&#x8bae; 12 &#x6708; 21 &#x65e5;&#x81f3; 22 &#x65e5;&#x4e0b;&#x8f7d;&#x8fc7;&#x5185;&#x5bb9;&#x7684;&#x7528;&#x6237;&#x65ad;&#x7f51;&#x3001;&#x5907;&#x4efd;&#x91cd;&#x8981;&#x6587;&#x4ef6;&#x3001;&#x4fee;&#x6539;&#x5bc6;&#x7801;&#x5e76;&#x91cd;&#x88c5; Windows&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/bmdqq1pfn4r60lbk7een0drbb/&quot;&gt;https://gamesnews.top/zh/items/bmdqq1pfn4r60lbk7een0drbb/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x884c;&#x4e1a;&#x4e0e;&#x8d5b;&#x4e8b;</category>
+      <pubDate>Thu, 24 Dec 2026 12:40:10 GMT</pubDate>
+      <guid isPermaLink="false">bmdqq1pfn4r60lbk7een0drbb</guid>
+      <author>noreply@localhost (Eurogamer)</author>
+    </item>
+    <item>
+      <title><![CDATA[《仁王 3》DLC 第二弹「天草大亂」推出 制作人柴田刚平受访谈设计理念]]></title>
+      <link>https://gamesnews.top/zh/items/ghhorgjyhhmktidfk0tj6k3do/</link>
+      <description>&lt;p&gt;&#x300a;&#x4ec1;&#x738b; 3&#x300b;DLC &#x7b2c;&#x4e8c;&#x5f39;&#x300c;&#x5929;&#x8349;&#x5927;&#x4e82;&#x300d;&#x5df2;&#x4e8e;&#x65e5;&#x524d;&#x63a8;&#x51fa;&#xff0c;&#x5236;&#x4f5c;&#x4eba;&#x67f4;&#x7530;&#x521a;&#x5e73;&#x63a5;&#x53d7;&#x5df4;&#x54c8;&#x59c6;&#x7279; GNN &#x4e66;&#x9762;&#x8bbf;&#x95ee;&#xff0c;&#x8bf4;&#x660e;&#x672c;&#x4f5c;&#x5c06;&#x5b8c;&#x7ed3;&#x7b2c;&#x4e00;&#x5f39;&#x300c;&#x6176;&#x5b89;&#x5730;&#x7344;&#x8b8a;&#x300d;&#x7684;&#x9634;&#x8c0b;&#x3002;DLC &#x65b0;&#x589e;&#x573a;&#x666f;&#x300c;&#x5cf6;&#x539f;&#x300d;&#x4e0e;&#x7ec8;&#x5c40;&#x6311;&#x6218;&#x300c;&#x4fee;&#x7f85;&#x6230;&#x5834;&#x300d;&#xff0c;&#x5e76;&#x8ffd;&#x52a0; 30 &#x79cd;&#x4ee5;&#x4e0a;&#x666e;&#x901a;&#x6b66;&#x6280;&#x3001;20 &#x79cd;&#x4ee5;&#x4e0a;&#x53d8;&#x5316;&#x6b66;&#x6280;&#xff1b;&#x540c;&#x65f6;&#x62e5;&#x6709;&#x4e24;&#x5f39;&#x53ef;&#x5f00;&#x653e;&#x9ad8;&#x96be;&#x5ea6;&#x300c;&#x4ec1;&#x738b;&#x7684;&#x65c5;&#x9014;&#xff08;&#x7b2c;&#x56db;&#x8f6e;&#xff09;&#x300d;&#x4e0e;&#x6700;&#x9ad8;&#x7a00;&#x6709;&#x5ea6;&#x300c;&#x795e;&#x5bf6;&#x300d;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://gnn.gamer.com.tw/detail.php?sn=317483&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/ghhorgjyhhmktidfk0tj6k3do/&quot;&gt;https://gamesnews.top/zh/items/ghhorgjyhhmktidfk0tj6k3do/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x8bc4;&#x6d4b;&#x4e0e;&#x6df1;&#x5ea6;</category>
+      <pubDate>Thu, 24 Dec 2026 11:23:47 GMT</pubDate>
+      <guid isPermaLink="false">ghhorgjyhhmktidfk0tj6k3do</guid>
+      <author>noreply@localhost (&#x5df4;&#x54c8;&#x59c6;&#x7279; GNN)</author>
+    </item>
+    <item>
+      <title><![CDATA[《玛奇英雄传：反抗命运》总监专访 谈舍弃极快节奏、伊菲开发与2027年1月公测]]></title>
+      <link>https://gamesnews.top/zh/items/tnuc3mc9kpnu78hwqfwsf8w61/</link>
+      <description>&lt;p&gt;&#x5df4;&#x54c8;&#x59c6;&#x7279; GNN &#x72ec;&#x5bb6;&#x4e13;&#x8bbf;&#x300a;&#x739b;&#x5947;&#x82f1;&#x96c4;&#x4f20;&#xff1a;&#x53cd;&#x6297;&#x547d;&#x8fd0;&#x300b;&#x9996;&#x5e2d;&#x603b;&#x76d1;&#x5434;&#x4e1c;&#x9521;&#xff0c;&#x4ed6;&#x8bf4;&#x660e;&#x65b0;&#x4f5c;&#x820d;&#x5f03;&#x539f;&#x4f5c;&#x7684;&#x6781;&#x5feb;&#x52a8;&#x4f5c;&#x8282;&#x594f;&#xff0c;&#x6539;&#x4e3a;&#x5f3a;&#x8c03;&#x4e2a;&#x4eba;&#x64cd;&#x4f5c;&#x4e0e;&#x8fde;&#x62db;&#x65f6;&#x673a;&#x3002;&#x4ed6;&#x5e76;&#x900f;&#x9732;&#x4f0a;&#x83f2;&#x6b63;&#x4ee5;&#x6cd5;&#x6756;&#x5c5e;&#x6027;&#x9b54;&#x6cd5;&#x5e08;&#x5b9a;&#x4f4d;&#x5f00;&#x53d1;&#x4e2d;&#xff0c;&#x4ed8;&#x8d39;&#x9879;&#x76ee;&#x4ee5;&#x5916;&#x89c2;&#x88c5;&#x626e;&#x548c;&#x901a;&#x884c;&#x8bc1;&#x4e3a;&#x4e3b;&#x3002;&#x6e38;&#x620f;&#x5c06;&#x4e8e;2027&#x5e74;1&#x6708;7&#x65e5;&#x81f3;14&#x65e5;&#x5728;PC&#x3001;PS5&#x53ca;PS5 Pro&#x5c55;&#x5f00;&#x4e24;&#x9636;&#x6bb5;&#x5168;&#x7403;&#x6d4b;&#x8bd5;&#xff0c;&#x65e0;&#x9700;&#x4e8b;&#x524d;&#x767b;&#x5f55;&#x6216;&#x62a5;&#x540d;&#xff0c;&#x5e76;&#x652f;&#x63f4;PS5&#x4e0e;PC&#x8de8;&#x5e73;&#x53f0;&#x8054;&#x673a;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://gnn.gamer.com.tw/detail.php?sn=317482&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/tnuc3mc9kpnu78hwqfwsf8w61/&quot;&gt;https://gamesnews.top/zh/items/tnuc3mc9kpnu78hwqfwsf8w61/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x8bc4;&#x6d4b;&#x4e0e;&#x6df1;&#x5ea6;</category>
+      <pubDate>Thu, 24 Dec 2026 11:00:01 GMT</pubDate>
+      <guid isPermaLink="false">tnuc3mc9kpnu78hwqfwsf8w61</guid>
+      <author>noreply@localhost (&#x5df4;&#x54c8;&#x59c6;&#x7279; GNN)</author>
+    </item>
+    <item>
+      <title><![CDATA[《LOST ORDER 落世循跡》開發團隊專訪 談轉型營運型 RPG 並評估家用主機版]]></title>
+      <link>https://gamesnews.top/zh/items/cvitk96fthsme59ijyn9wogv0/</link>
+      <description>&lt;p&gt;&#x5df4;&#x54c8;&#x59c6;&#x7279; GNN &#x4ee5;&#x66f8;&#x9762;&#x5c08;&#x8a2a; Cygames &#x8207; CyDesignation &#x7684;&#x5ca1;&#x7530;&#x4f51;&#x6b21;&#x3001;&#x677e;&#x91ce;&#x6cf0;&#x5df1;&#x8207;&#x5409;&#x7530;&#x660e;&#x5f65;&#xff0c;&#x5718;&#x968a;&#x8aaa;&#x660e;&#x300a;LOST ORDER &#x843d;&#x4e16;&#x5faa;&#x8de1;&#x300b;&#x5df2;&#x5f9e; 2016 &#x5e74;&#x767c;&#x8868;&#x7684;&#x5373;&#x6642;&#x6230;&#x8853;&#x904a;&#x6232;&#x6539;&#x70ba;&#x6b63;&#x7d71;&#x56de;&#x5408;&#x5236;&#x6307;&#x4ee4;&#x5f0f;&#x6230;&#x9b25; RPG&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://gnn.gamer.com.tw/detail.php?sn=317474&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/cvitk96fthsme59ijyn9wogv0/&quot;&gt;https://gamesnews.top/zh/items/cvitk96fthsme59ijyn9wogv0/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x8bc4;&#x6d4b;&#x4e0e;&#x6df1;&#x5ea6;</category>
+      <pubDate>Thu, 24 Dec 2026 10:09:07 GMT</pubDate>
+      <guid isPermaLink="false">cvitk96fthsme59ijyn9wogv0</guid>
+      <author>noreply@localhost (&#x5df4;&#x54c8;&#x59c6;&#x7279; GNN)</author>
+    </item>
+    <item>
+      <title><![CDATA[Epic 警告《要塞英雄》公開島嶼使用 AI 代打可能遭封禁]]></title>
+      <link>https://gamesnews.top/zh/items/pzggy17h3g81be1twdchwrs5x/</link>
+      <description>&lt;p&gt;Epic Games &#x5728; 12 &#x6708; 22 &#x65e5;&#x516c;&#x544a;&#xff0c;&#x300a;&#x8981;&#x585e;&#x82f1;&#x96c4;&#x300b;&#x73a9;&#x5bb6;&#x82e5;&#x5728;&#x5df2;&#x516c;&#x958b;&#x5cf6;&#x5dbc;&#x4e0a;&#x4f7f;&#x7528; Skydive &#x7b49; AI &#x5de5;&#x5177;&#x5c0d;&#x6230;&#xff0c;&#x53ef;&#x80fd;&#x9762;&#x81e8;&#x505c;&#x6b0a;&#x6216;&#x5c01;&#x7981;&#xff0c;&#x5b98;&#x65b9;&#x5c07;&#x5176;&#x8207;&#x4e00;&#x822c;&#x5916;&#x639b;&#x8996;&#x70ba;&#x540c;&#x7b49;&#x7684;&#x4f5c;&#x5f0a;&#x884c;&#x70ba;&#x3002;&#x5b98;&#x65b9;&#x540c;&#x6642;&#x8868;&#x793a;&#xff0c;&#x5275;&#x4f5c;&#x8005;&#x7528; AI &#x6e2c;&#x8a66;&#x81ea;&#x5df1;&#x5c1a;&#x672a;&#x516c;&#x958b;&#x7684;&#x5cf6;&#x5dbc;&#x5c6c;&#x65bc;&#x6b63;&#x7576;&#x7528;&#x9014;&#x3002;&#x6b64;&#x524d;&#x5be6;&#x6cc1;&#x4e3b; Lacy &#x8207; StableRonaldo &#x66fe;&#x5728;&#x5275;&#x610f;&#x6a21;&#x5f0f;&#x4ee5; Skydive &#x9032;&#x884c;&#x5c0d;&#x6230;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.4gamers.com.tw/news/detail/84188/fortnite-warns-ai-players-could-get-banned&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/pzggy17h3g81be1twdchwrs5x/&quot;&gt;https://gamesnews.top/zh/items/pzggy17h3g81be1twdchwrs5x/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x884c;&#x4e1a;&#x4e0e;&#x8d5b;&#x4e8b;</category>
+      <pubDate>Thu, 24 Dec 2026 07:41:33 GMT</pubDate>
+      <guid isPermaLink="false">pzggy17h3g81be1twdchwrs5x</guid>
+      <author>noreply@localhost (4Gamers)</author>
+    </item>
+    <item>
+      <title><![CDATA[《白色相簿2 画面强化版》公开首部宣传影片与Steam页面，定于2027年3月25日登陆Steam和Switch]]></title>
+      <link>https://gamesnews.top/zh/items/xq4t9uj4ha7gbzqmd7d3oa2ry/</link>
+      <description>&lt;p&gt;AQUAPLUS&#x516c;&#x5f00;&#x300a;&#x767d;&#x8272;&#x76f8;&#x7c3f;2 &#x753b;&#x9762;&#x5f3a;&#x5316;&#x7248;&#x300b;&#x9996;&#x90e8;&#x5ba3;&#x4f20;&#x5f71;&#x7247;&#xff0c;&#x5e76;&#x4e0a;&#x7ebf;Steam&#x9875;&#x9762;&#xff1b;&#x6e38;&#x620f;&#x9884;&#x5b9a;2027&#x5e74;3&#x6708;25&#x65e5;&#x767b;&#x9646;Steam&#x4e0e;Nintendo Switch&#x3002;&#x753b;&#x9762;&#x5f3a;&#x5316;&#x7248;&#x91c7;&#x7528;&#x5168;&#x65b0;&#x89c6;&#x89c9;&#x5448;&#x73b0;&#xff0c;&#x6536;&#x5f55;2&#x90e8;&#x8ffd;&#x52a0;&#x5267;&#x60c5;&#x4f5c;&#x54c1;&#x3001;5&#x90e8;&#x5e7f;&#x64ad;&#x5267;CD&#x548c;9&#x90e8;&#x5c0f;&#x8bf4;&#xff1b;Steam&#x7248;&#x9996;&#x6b21;&#x652f;&#x63f4;&#x591a;&#x56fd;&#x8bed;&#x8a00;&#xff0c;&#x9664;&#x65e5;&#x6587;&#x5916;&#x65b0;&#x589e;&#x82f1;&#x6587;&#x3001;&#x7e41;&#x4f53;&#x4e2d;&#x6587;&#x548c;&#x7b80;&#x4f53;&#x4e2d;&#x6587;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://gnn.gamer.com.tw/detail.php?sn=317406&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/xq4t9uj4ha7gbzqmd7d3oa2ry/&quot;&gt;https://gamesnews.top/zh/items/xq4t9uj4ha7gbzqmd7d3oa2ry/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x65b0;&#x4f5c;&#x53d1;&#x552e;</category>
+      <pubDate>Thu, 24 Dec 2026 07:37:06 GMT</pubDate>
+      <guid isPermaLink="false">xq4t9uj4ha7gbzqmd7d3oa2ry</guid>
+      <author>noreply@localhost (&#x5df4;&#x54c8;&#x59c6;&#x7279; GNN)</author>
+    </item>
+    <item>
+      <title><![CDATA[《天涯明月刀 M》推出「承鋒」赛季改版，开启 S5《承傳》并联动《流星・蝴蝶・劍》]]></title>
+      <link>https://gamesnews.top/zh/items/vgfl02air2yv3i0xcgjr0mhhp/</link>
+      <description>&lt;p&gt;Garena &#x4e3a;&#x300a;&#x5929;&#x6daf;&#x660e;&#x6708;&#x5200; M&#x300b;&#x63a8;&#x51fa;&#x300c;&#x627f;&#x92d2;&#x300d;&#x8d5b;&#x5b63;&#x6539;&#x7248;&#xff0c;&#x5f00;&#x542f; S5 &#x8d5b;&#x5b63;&#x300a;&#x627f;&#x50b3;&#x300b;&#xff0c;&#x5e76;&#x52a0;&#x5165;&#x53e4;&#x9f99;&#x6b66;&#x4fa0;&#x5b87;&#x5b99;&#x8054;&#x52a8;&#x300a;&#x6d41;&#x661f;&#x30fb;&#x8774;&#x8776;&#x30fb;&#x528d;&#x300b;&#x3002;&#x672c;&#x6b21;&#x6539;&#x7248;&#x5e26;&#x6765;&#x60ac;&#x8d4f;&#x3001;&#x767e;&#x4e1a;&#x4e89;&#x593a;&#x3001;&#x8de8;&#x670d; 40V40 &#x8054;&#x8d5b;&#x6218;&#x573a;&#x3001;&#x53e4;&#x5883;&#x5bfb;&#x9f99;&#x65b0;&#x5730;&#x56fe;&#x6606;&#x4ed1;&#x5bab;&#xff0c;&#x4ee5;&#x53ca;&#x62cd;&#x7167; 4.0 &#x7684;&#x8868;&#x6f14;&#x6a21;&#x5f0f;&#xff1b;&#x7b56;&#x7565;&#x73a9;&#x6cd5;&#x5043;&#x620f;&#x4e89;&#x9b41;&#x5c06;&#x5728;&#x65b0;&#x8d5b;&#x5b63;&#x540e;&#x7eed;&#x4e0a;&#x7ebf;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://gnn.gamer.com.tw/detail.php?sn=317399&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/vgfl02air2yv3i0xcgjr0mhhp/&quot;&gt;https://gamesnews.top/zh/items/vgfl02air2yv3i0xcgjr0mhhp/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x7248;&#x672c;&#x66f4;&#x65b0;&#x4e0e; DLC</category>
+      <pubDate>Thu, 24 Dec 2026 04:43:53 GMT</pubDate>
+      <guid isPermaLink="false">vgfl02air2yv3i0xcgjr0mhhp</guid>
+      <author>noreply@localhost (&#x5df4;&#x54c8;&#x59c6;&#x7279; GNN)</author>
+    </item>
+    <item>
+      <title><![CDATA[日版《超異域公主連結☆Re:Dive》結束緊急維護重啟服務 補償17,070個寶石]]></title>
+      <link>https://gamesnews.top/zh/items/o71ir7ob5w79qiqgmlk28feze/</link>
+      <description>&lt;p&gt;Cygames &#x65d7;&#x4e0b;&#x65e5;&#x7248;&#x300a;&#x8d85;&#x7570;&#x57df;&#x516c;&#x4e3b;&#x9023;&#x7d50;&#x2606;Re:Dive&#x300b;&#x65bc;&#x4eca;&#x65e5; 12:00&#xff08;UTC+9&#xff09;&#x7d50;&#x675f;&#x81ea; 12 &#x6708; 7 &#x65e5;&#x958b;&#x59cb;&#x7684;&#x7dca;&#x6025;&#x7dad;&#x8b77;&#x4e26;&#x91cd;&#x555f;&#x670d;&#x52d9;&#xff0c;&#x767c;&#x653e; 5,000 &#x500b;&#x5bf6;&#x77f3;&#x81f4;&#x6b49;&#x53ca; 12,070 &#x500b;&#x5bf6;&#x77f3;&#x7b49;&#x88dc;&#x511f;&#xff0c;&#x5408;&#x8a08; 17,070 &#x500b;&#x5bf6;&#x77f3;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://gnn.gamer.com.tw/detail.php?sn=317384&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/o71ir7ob5w79qiqgmlk28feze/&quot;&gt;https://gamesnews.top/zh/items/o71ir7ob5w79qiqgmlk28feze/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x7248;&#x672c;&#x66f4;&#x65b0;&#x4e0e; DLC</category>
+      <pubDate>Thu, 24 Dec 2026 03:02:30 GMT</pubDate>
+      <guid isPermaLink="false">o71ir7ob5w79qiqgmlk28feze</guid>
+      <author>noreply@localhost (&#x5df4;&#x54c8;&#x59c6;&#x7279; GNN)</author>
+    </item>
+    <item>
+      <title><![CDATA[动视称《使命召唤：现代战争 4》带来「有意义」同比增长，但该作年度销量仅列第五]]></title>
+      <link>https://gamesnews.top/zh/items/oq4alp810ewul4c9qbj10gcb0/</link>
+      <description>&lt;p&gt;&#x52a8;&#x89c6;&#x53d1;&#x8a00;&#x4eba;&#x79f0;&#x300a;&#x4f7f;&#x547d;&#x53ec;&#x5524;&#xff1a;&#x73b0;&#x4ee3;&#x6218;&#x4e89; 4&#x300b;&#x4e3a;&#x7cfb;&#x5217;&#x5e26;&#x6765;&#x300c;&#x6709;&#x610f;&#x4e49;&#x300d;&#x7684;&#x540c;&#x6bd4;&#x589e;&#x957f;&#xff0c;&#x5e76;&#x79f0;&#x8fd9;&#x662f;&#x7cfb;&#x5217;&#x5341;&#x4f59;&#x5e74;&#x6765;&#x8bc4;&#x4ef7;&#x6700;&#x9ad8;&#x7684;&#x4e00;&#x4f5c;&#xff0c;&#x4f46; Circana &#x6570;&#x636e;&#x663e;&#x793a;&#x5b83;&#x76ee;&#x524d;&#x4ec5;&#x5217;&#x5e74;&#x5ea6;&#x9500;&#x91cf;&#x7b2c;&#x4e94;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/oq4alp810ewul4c9qbj10gcb0/&quot;&gt;https://gamesnews.top/zh/items/oq4alp810ewul4c9qbj10gcb0/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x8bc4;&#x6d4b;&#x4e0e;&#x6df1;&#x5ea6;</category>
+      <pubDate>Wed, 23 Dec 2026 23:15:34 GMT</pubDate>
+      <guid isPermaLink="false">oq4alp810ewul4c9qbj10gcb0</guid>
+      <author>noreply@localhost (IGN)</author>
+    </item>
+    <item>
+      <title><![CDATA[《最终幻想7 Revelation》试玩前瞻：新战斗系统与五台扩展，开放世界内容密度引担忧]]></title>
+      <link>https://gamesnews.top/zh/items/u0996a8hwu61rfl0tpb6tzhh3/</link>
+      <description>&lt;p&gt;IGN &#x7684;&#x8bd5;&#x73a9;&#x524d;&#x77bb;&#x663e;&#x793a;&#xff0c;&#x300a;&#x6700;&#x7ec8;&#x5e7b;&#x60f3;7 Revelation&#x300b;&#x4f5c;&#x4e3a;&#x91cd;&#x5236;&#x4e09;&#x90e8;&#x66f2;&#x7ec8;&#x7ae0;&#xff0c;&#x5ef6;&#x7eed;&#x5b9e;&#x65f6;&#x52a8;&#x4f5c;&#x4e0e; ATB &#x6218;&#x6597;&#xff0c;&#x5e76;&#x8ba9; Cid&#x3001;Vincent &#x53ef;&#x64cd;&#x4f5c;&#xff0c;&#x8fd8;&#x52a0;&#x5165;&#x7c7b;&#x4f3c;&#x804c;&#x4e1a;&#x7cfb;&#x7edf;&#x7684; FITS&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.ign.com/articles/can-final-fantasy-7-revelation-do-the-great-original-story-justice&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/u0996a8hwu61rfl0tpb6tzhh3/&quot;&gt;https://gamesnews.top/zh/items/u0996a8hwu61rfl0tpb6tzhh3/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x8bc4;&#x6d4b;&#x4e0e;&#x6df1;&#x5ea6;</category>
+      <pubDate>Wed, 23 Dec 2026 18:00:00 GMT</pubDate>
+      <guid isPermaLink="false">u0996a8hwu61rfl0tpb6tzhh3</guid>
+      <author>noreply@localhost (IGN)</author>
+    </item>
+    <item>
+      <title><![CDATA[任天堂介绍向 Nintendo Switch 2 转移数据的两种方法]]></title>
+      <link>https://gamesnews.top/zh/items/lgqdqibrld3e2s18pekzufoi4/</link>
+      <description>&lt;p&gt;&#x4efb;&#x5929;&#x5802;&#x8bf4;&#x660e;&#x5c06; Nintendo Switch &#x6570;&#x636e;&#x8f6c;&#x79fb;&#x81f3; Nintendo Switch 2 &#x7684;&#x4e24;&#x79cd;&#x65b9;&#x6cd5;&#xff1a;&#x4e24;&#x53f0;&#x4e3b;&#x673a;&#x9760;&#x8fd1;&#x65f6;&#x901a;&#x8fc7;&#x672c;&#x5730;&#x901a;&#x4fe1;&#x65e0;&#x7ebf;&#x4f20;&#x8f93;&#xff0c;&#x6216;&#x5148;&#x4e0a;&#x4f20;&#x81f3;&#x670d;&#x52a1;&#x5668;&#x518d;&#x4e0b;&#x8f7d;&#x3002;&#x6570;&#x5b57;&#x8f6f;&#x4ef6;&#x3001;&#x7528;&#x6237;&#x3001;&#x5b58;&#x6863;&#x3001;&#x622a;&#x56fe;&#x548c;&#x89c6;&#x9891;&#x7b49;&#x53ef;&#x8f6c;&#x79fb;&#xff0c;&#x84dd;&#x7259;&#x97f3;&#x9891;&#x8bbe;&#x7f6e;&#x3001;&#x6309;&#x952e;&#x6620;&#x5c04;&#x4ee5;&#x53ca;&#x65f6;&#x95f4;&#x3001;&#x65f6;&#x533a;&#x3001;&#x5730;&#x533a;&#x548c;&#x8bed;&#x8a00;&#x4e0d;&#x4f1a;&#x8f6c;&#x79fb;&#x3002;&#x670d;&#x52a1;&#x5668;&#x65b9;&#x5f0f;&#x9700;&#x8054;&#x7f51;&#x5e76;&#x767b;&#x5f55; Nintendo Account&#xff0c;&#x4e0a;&#x4f20;&#x6570;&#x636e;&#x6700;&#x591a;&#x4fdd;&#x5b58;&#x4e00;&#x5e74;&#xff0c;&#x6e90;&#x4e3b;&#x673a;&#x5c06;&#x88ab;&#x521d;&#x59cb;&#x5316;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.nintendo.com/us/whatsnew/want-to-transfer-your-stuff-to-nintendo-switch-2-heres-how/&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/lgqdqibrld3e2s18pekzufoi4/&quot;&gt;https://gamesnews.top/zh/items/lgqdqibrld3e2s18pekzufoi4/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x8bc4;&#x6d4b;&#x4e0e;&#x6df1;&#x5ea6;</category>
+      <pubDate>Wed, 23 Dec 2026 17:00:00 GMT</pubDate>
+      <guid isPermaLink="false">lgqdqibrld3e2s18pekzufoi4</guid>
+      <author>noreply@localhost (Nintendo What&apos;s New)</author>
+    </item>
+    <item>
+      <title><![CDATA[Epic Games Store 24小时限免《Fortune Seller》，领取后可永久保留]]></title>
+      <link>https://gamesnews.top/zh/items/v7p3jyy2ily1i22chah0sa05o/</link>
+      <description>&lt;p&gt;Epic Games Store &#x5373;&#x65e5;&#x8d77;&#x5728;&#x5723;&#x8bde;&#x4fc3;&#x9500;&#x4e2d;&#x5f00;&#x542f;&#x300a;Fortune Seller&#x300b;24&#x5c0f;&#x65f6;&#x9650;&#x514d;&#xff0c;&#x73a9;&#x5bb6;&#x53ef;&#x5728;&#x53f0;&#x6e7e;&#x65f6;&#x95f4;12&#x6708;25&#x65e5;00:00&#x524d;&#x9886;&#x53d6;&#x5e76;&#x6c38;&#x4e45;&#x4fdd;&#x7559;&#x81f3;&#x6e38;&#x620f;&#x5e93;&#x3002;&#x8be5;&#x4f5c;&#x7531;&#x745e;&#x5178;&#x72ec;&#x7acb;&#x56e2;&#x961f; Kiwick Studios &#x5f00;&#x53d1;&#xff0c;&#x628a;&#x4fc4;&#x7f57;&#x65af;&#x65b9;&#x5757;&#x5f0f;&#x80cc;&#x5305;&#x7ba1;&#x7406;&#x4e0e;&#x8089;&#x9e3d;&#x5361;&#x724c;&#x7ed3;&#x5408;&#x8fdb;&#x53e4;&#x8463;&#x5e97;&#x7ecf;&#x8425;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.4gamers.com.tw/news/detail/84174/fortune-seller-is-free-to-keep-on-epic-games-store-for-24hr&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/v7p3jyy2ily1i22chah0sa05o/&quot;&gt;https://gamesnews.top/zh/items/v7p3jyy2ily1i22chah0sa05o/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x4f18;&#x60e0;&#x4e0e;&#x8ba2;&#x9605;</category>
+      <pubDate>Wed, 23 Dec 2026 16:25:23 GMT</pubDate>
+      <guid isPermaLink="false">v7p3jyy2ily1i22chah0sa05o</guid>
+      <author>noreply@localhost (4Gamers)</author>
+    </item>
+    <item>
+      <title><![CDATA[《鸣潮》4.0「永明的烬焰」试玩：驾驶机甲「隧铠」穿行西部荒野]]></title>
+      <link>https://gamesnews.top/zh/items/r2n7zn0uhlb461nrxzth440ss/</link>
+      <description>&lt;p&gt;&#x6e38;&#x7814;&#x793e;&#x4f53;&#x9a8c;&#x300a;&#x9e23;&#x6f6e;&#x300b;4.0&#x7248;&#x672c;&#x300c;&#x6c38;&#x660e;&#x7684;&#x70ec;&#x7130;&#x300d;&#x4e3b;&#x7ebf;&#xff0c;&#x65b0;&#x8f7d;&#x5177;&#x673a;&#x7532;&#x300c;&#x96a7;&#x94e0;&#x300d;&#x53ef;&#x5728;&#x897f;&#x90e8;&#x725b;&#x4ed4;&#x98ce;&#x7684;&#x65b0;&#x8054;&#x90a6;&#x8352;&#x91ce;&#x81ea;&#x7531;&#x98de;&#x884c;&#x5e76;&#x76f4;&#x63a5;&#x6295;&#x5165;&#x6218;&#x6597;&#xff0c;&#x8ba9;&#x8dd1;&#x56fe;&#x4e0e;&#x6218;&#x6597;&#x7684;&#x8854;&#x63a5;&#x66f4;&#x987a;&#x3002;&#x8be5;&#x7248;&#x672c;&#x628a;&#x6dd8;&#x91d1;&#x5ba2;&#x7684;&#x897f;&#x90e8;&#x6545;&#x4e8b;&#x5957;&#x5728;&#x79d1;&#x5e7b;&#x5916;&#x58f3;&#x4e0b;&#xff0c;&#x65b0;&#x89d2;&#x8272;&#x9732;&#x5e0c;&#x5c14;&#x5219;&#x4ee5;&#x5938;&#x5f20;&#x7684; 2D &#x559c;&#x5267;&#x6f14;&#x51fa;&#x767b;&#x573a;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.yystv.cn/p/14804&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/r2n7zn0uhlb461nrxzth440ss/&quot;&gt;https://gamesnews.top/zh/items/r2n7zn0uhlb461nrxzth440ss/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x8bc4;&#x6d4b;&#x4e0e;&#x6df1;&#x5ea6;</category>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="false">r2n7zn0uhlb461nrxzth440ss</guid>
+      <author>noreply@localhost (&#x6e38;&#x7814;&#x793e;)</author>
+    </item>
+    <item>
+      <title><![CDATA[《Monsters & Memories》更新加入纳鲁克阵营]]></title>
+      <link>https://gamesnews.top/zh/items/yzbbsv69prc3orllsmo13cix3/</link>
+      <description>&lt;p&gt;&#x300a;Monsters &amp;amp; Memories&#x300b;&#x516c;&#x5e03;&#x65b0;&#x66f4;&#x65b0;&#xff0c;&#x4e3a;&#x6e38;&#x620f;&#x52a0;&#x5165;&#x7eb3;&#x9c81;&#x514b;&#xff08;Naruk&#xff09;&#x9635;&#x8425;&#x3002;&#x5df2;&#x8d2d;&#x4e70;&#x8be5;&#x6e38;&#x620f;&#x7684;&#x73a9;&#x5bb6;&#x73b0;&#x5728;&#x5373;&#x53ef;&#x4f53;&#x9a8c;&#x8fd9;&#x4e00;&#x65b0;&#x9635;&#x8425;&#x5185;&#x5bb9;&#xff0c;&#x76ee;&#x524d;&#x8be5;&#x66f4;&#x65b0;&#x5df2;&#x4e0a;&#x7ebf;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.uploadvr.com/ancient-dungeon-vr-releases-its-biggest-free-update-yet/&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/yzbbsv69prc3orllsmo13cix3/&quot;&gt;https://gamesnews.top/zh/items/yzbbsv69prc3orllsmo13cix3/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x7248;&#x672c;&#x66f4;&#x65b0;&#x4e0e; DLC</category>
+      <pubDate>Wed, 23 Dec 2026 15:14:22 GMT</pubDate>
+      <guid isPermaLink="false">yzbbsv69prc3orllsmo13cix3</guid>
+      <author>noreply@localhost (UploadVR)</author>
+    </item>
+    <item>
+      <title><![CDATA[《Dungeons of Eternity》Frostbound 冬季更新上线，新增永久领域、Nova 狼与跨平台好友]]></title>
+      <link>https://gamesnews.top/zh/items/jc3mv0tmnjz54m60a2497bvdh/</link>
+      <description>&lt;p&gt;&#x300a;Dungeons of Eternity&#x300b;&#x51ac;&#x5b63;&#x66f4;&#x65b0;&#x201c;Frostbound&#x201d;&#x73b0;&#x5df2;&#x4e0a;&#x7ebf;&#xff0c;&#x628a;&#x53bb;&#x5e74;&#x7684;&#x5b63;&#x8282;&#x6027;&#x6d3b;&#x52a8;&#x53d8;&#x4e3a;&#x5e26;&#x4e13;&#x5c5e;&#x97f3;&#x4e50;&#x548c;&#x51b0;&#x6d1e;&#x623f;&#x95f4;&#x7684;&#x6c38;&#x4e45;&#x9886;&#x57df;&#x3002;&#x66f4;&#x65b0;&#x52a0;&#x5165;&#x8fde;&#x67b7;&#x3001;&#x65b0;&#x654c;&#x4eba; Ice Golems &#x4e0e; Frosty Kamikaze&#x3001;&#x65b0;&#x5371;&#x9669;&#x8981;&#x7d20;&#x53ca;&#x7edf;&#x4e00;&#x8de8;&#x5e73;&#x53f0;&#x597d;&#x53cb;&#x7cfb;&#x7edf;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.uploadvr.com/dungeons-of-eternitys-frostbound-update-is-a-big-one/&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/jc3mv0tmnjz54m60a2497bvdh/&quot;&gt;https://gamesnews.top/zh/items/jc3mv0tmnjz54m60a2497bvdh/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x7248;&#x672c;&#x66f4;&#x65b0;&#x4e0e; DLC</category>
+      <pubDate>Wed, 23 Dec 2026 15:14:11 GMT</pubDate>
+      <guid isPermaLink="false">jc3mv0tmnjz54m60a2497bvdh</guid>
+      <author>noreply@localhost (UploadVR)</author>
+    </item>
+    <item>
+      <title><![CDATA[《惡靈古堡 9：安魂曲》追加故事「史班瑟的迴響」開放預購 同步公開短篇動畫集與周邊情報]]></title>
+      <link>https://gamesnews.top/zh/items/ol1bxytvbrpsnydfpa1ftg14w/</link>
+      <description>&lt;p&gt;CAPCOM &#x4eca;&#x65e5;&#xff08;12/23&#xff09;&#x5ba3;&#x5e03;&#xff0c;&#x9810;&#x5b9a; 2027 &#x5e74; 3 &#x6708; 19 &#x65e5;&#xff08;&#x4e94;&#xff09;&#x767c;&#x552e;&#x7684;&#x300a; &#x60e1;&#x9748;&#x53e4;&#x5821; 9&#xff1a;&#x5b89;&#x9b42;&#x66f2; &#x300b;&#x8ffd;&#x52a0;&#x6545;&#x4e8b;&#x300c;&#x53f2;&#x73ed;&#x745f;&#x7684;&#x8ff4;&#x97ff;&#x300d;&#x4ee5;&#x53ca;&#x5305;&#x542b;&#x672c;&#x7bc7;&#x8207;&#x8ffd;&#x52a0;&#x6545;&#x4e8b;&#x7684;&#x300c;&#x5468;&#x5e74;&#x7248;&#x300d;&#x73fe;&#x5df2;&#x9678;&#x7e8c;&#x5728;&#x5404;&#x5927;&#x904a;&#x6232;&#x5e73;&#x53f0;&#x958b;&#x653e;&#x9810;&#x8cfc;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://gnn.gamer.com.tw/detail.php?sn=317379&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/ol1bxytvbrpsnydfpa1ftg14w/&quot;&gt;https://gamesnews.top/zh/items/ol1bxytvbrpsnydfpa1ftg14w/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x7248;&#x672c;&#x66f4;&#x65b0;&#x4e0e; DLC</category>
+      <pubDate>Wed, 23 Dec 2026 12:41:24 GMT</pubDate>
+      <guid isPermaLink="false">ol1bxytvbrpsnydfpa1ftg14w</guid>
+      <author>noreply@localhost (&#x5df4;&#x54c8;&#x59c6;&#x7279; GNN)</author>
+    </item>
+    <item>
+      <title><![CDATA[紀念 RGG Studio 最新作品《異於天堂》發售 《人中之龍 極 / 極 2》一折特價中]]></title>
+      <link>https://gamesnews.top/zh/items/ciqixeoo6rwwmphj2lppvlnm5/</link>
+      <description>&lt;p&gt;&#x4e16;&#x96c5;&#x80a1;&#x4efd;&#x6709;&#x9650;&#x516c;&#x53f8;&#x5ba3;&#x5e03;&#x5c07;&#x8209;&#x8fa6;&#x300c;Steam &#x51ac;&#x5b63;&#x7279;&#x8ce3;&#x300d;&#xff0c;&#x65bc; Steam &#x8ca9;&#x552e;&#x7684; SEGA&#x2027;ATLUS &#x90e8;&#x4efd; PC &#x904a;&#x6232;&#x4f5c;&#x54c1;&#x5c07;&#x9650;&#x671f;&#x7279;&#x50f9;&#x3002; &#x7279;&#x8ce3;&#x671f;&#x9593;&#x622a;&#x81f3; 2027 &#x5e74; 1 &#x6708; 4 &#x65e5;&#xff08;&#x4e00;&#xff09;&#x6b62;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://gnn.gamer.com.tw/detail.php?sn=317374&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/ciqixeoo6rwwmphj2lppvlnm5/&quot;&gt;https://gamesnews.top/zh/items/ciqixeoo6rwwmphj2lppvlnm5/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x884c;&#x4e1a;&#x4e0e;&#x8d5b;&#x4e8b;</category>
+      <pubDate>Wed, 23 Dec 2026 11:06:23 GMT</pubDate>
+      <guid isPermaLink="false">ciqixeoo6rwwmphj2lppvlnm5</guid>
+      <author>noreply@localhost (&#x5df4;&#x54c8;&#x59c6;&#x7279; GNN)</author>
+    </item>
+    <item>
+      <title><![CDATA[Platinum boss has ‘no regrets’ over major departures, confirms Project GG ‘on hold’]]></title>
+      <link>https://gamesnews.top/zh/items/pc5b8v1cjvurg3up4z78bsqbw/</link>
+      <description>&lt;p&gt;PlatinumGames CEO Atsushi Inaba says he has no regrets over decisions that appear to have seen many senior creators leave the studio&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/pc5b8v1cjvurg3up4z78bsqbw/&quot;&gt;https://gamesnews.top/zh/items/pc5b8v1cjvurg3up4z78bsqbw/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x8bc4;&#x6d4b;&#x4e0e;&#x6df1;&#x5ea6;</category>
+      <pubDate>Wed, 23 Dec 2026 10:16:00 GMT</pubDate>
+      <guid isPermaLink="false">pc5b8v1cjvurg3up4z78bsqbw</guid>
+      <author>noreply@localhost (Video Games Chronicle)</author>
+    </item>
+    <item>
+      <title><![CDATA[《卡厄思夢境》「銀河系災害」第 6 季「關於不朽的假說」第 1 章上線 新戰鬥員「伊瑟雅」登場]]></title>
+      <link>https://gamesnews.top/zh/items/nqvy233ae9pg6cqwvmv3lzywm/</link>
+      <description>&lt;p&gt;&#x63a2;&#x7d22;&#x300c;&#x64ad;&#x7a2e;&#x9032;&#x5316;&#x300d;&#x9ad4;&#x9a57;&#x6599;&#x7406;&#x5a01;&#x529b; &#x65b0;&#x6230;&#x9b25;&#x54e1;&#x300c;&#x4f0a;&#x745f;&#x96c5;&#x300d;&#x651c;&#x624b;&#x5925;&#x4f34;&#x53c3;&#x6230; &#x5728;&#x7b2c; 6 &#x5b63;&#x5e8f;&#x5e55;&#x7b2c; 1 &#x7ae0;&#x300c;&#x672a;&#x77e5;&#x7269;&#x8cea;&#x8207;&#x751f;&#x5b58;&#x6cd5;&#x5247;&#x300d;&#x88e1;&#xff0c;&#x8266;&#x9577;&#x4e00;&#x884c;&#x4eba;&#x53d7;&#x8a17;&#x5354;&#x5c0b;&#x5931;&#x8e64;&#x7814;&#x7a76;&#x54e1;&#xff0c;&#x4e00;&#x8def;&#x63a2;&#x7d22;&#x5168;&#x65b0;&#x5361;&#x5384;&#x601d;&#x300c;&#x64ad;&#x7a2e;&#x9032;&#x5316;&#x300d;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://gnn.gamer.com.tw/detail.php?sn=317354&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/nqvy233ae9pg6cqwvmv3lzywm/&quot;&gt;https://gamesnews.top/zh/items/nqvy233ae9pg6cqwvmv3lzywm/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x7248;&#x672c;&#x66f4;&#x65b0;&#x4e0e; DLC</category>
+      <pubDate>Wed, 23 Dec 2026 09:16:27 GMT</pubDate>
+      <guid isPermaLink="false">nqvy233ae9pg6cqwvmv3lzywm</guid>
+      <author>noreply@localhost (&#x5df4;&#x54c8;&#x59c6;&#x7279; GNN)</author>
+    </item>
+    <item>
+      <title><![CDATA[《星际公民》Alpha 5.0“新地平线”宣传视频]]></title>
+      <link>https://gamesnews.top/zh/items/jl0eag2vy4p528bu3ruqr8sr9/</link>
+      <description>&lt;p&gt;&#x73b0;&#x5df2;&#x4e0a;&#x7ebf; &#x300a;&#x661f;&#x9645;&#x516c;&#x6c11;&#x300b;Alpha 5.0&#x201c;&#x65b0;&#x5730;&#x5e73;&#x7ebf;&#x201d;&#x5e26;&#x6765;&#x4e86;&#x4e00;&#x4e2a;&#x5b8c;&#x6574;&#x5448;&#x73b0;&#x7684;&#x661f;&#x7403;&#x3001;&#x516d;&#x5927;&#x57fa;&#x7840;&#x6280;&#x672f;&#x652f;&#x67f1;&#x3001;&#x91cd;&#x65b0;&#x8bbe;&#x8ba1;&#x7684;&#x4efb;&#x52a1;&#x7cfb;&#x7edf;&#x3001;&#x5168;&#x65b0;&#x7684;&#x53d9;&#x4e8b;&#x5a01;&#x80c1;&#xff0c;&#x4ee5;&#x53ca;&#x6e38;&#x620f;&#x4e2d;&#x9996;&#x6279;&#x53ef;&#x7528;&#x4e8e;&#x5236;&#x9020;&#x7684;&#x8f7d;&#x5177;&#x3002;&#x8be5;&#x7248;&#x672c;&#x66f4;&#x65b0;&#x5df2;&#x6b63;&#x5f0f;&#x4e0a;&#x7ebf;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.ign.com.cn/xing-ji-gong-min/64907/xing-ji-gong-min-alpha-50xin-di-ping-xian-xuan-chuan-shi-pin&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/jl0eag2vy4p528bu3ruqr8sr9/&quot;&gt;https://gamesnews.top/zh/items/jl0eag2vy4p528bu3ruqr8sr9/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x7248;&#x672c;&#x66f4;&#x65b0;&#x4e0e; DLC</category>
+      <pubDate>Wed, 23 Dec 2026 07:02:38 GMT</pubDate>
+      <guid isPermaLink="false">jl0eag2vy4p528bu3ruqr8sr9</guid>
+      <author>noreply@localhost (IGN &#x4e2d;&#x56fd;)</author>
+    </item>
+    <item>
+      <title><![CDATA[在拉斯维加斯，千人公开赛成了一场玩家的嘉年华]]></title>
+      <link>https://gamesnews.top/zh/items/mqw7unzpl13g6zvlyzkcapi9s/</link>
+      <description>&lt;p&gt;&#x62c9;&#x65af;&#x7ef4;&#x52a0;&#x65af;&#xff0c;&#x4e00;&#x5ea7;&#x5411;&#x6765;&#x4e0d;&#x7f3a;&#x70ed;&#x95f9;&#x7684;&#x57ce;&#x5e02;&#x3002; &#x521a;&#x4e0b;&#x98de;&#x673a;&#xff0c;&#x822a;&#x7ad9;&#x697c;&#x91cc;&#x4e00;&#x6392;&#x6392;&#x4eae;&#x7740;&#x706f;&#x7684;&#x8001;&#x864e;&#x673a;&#x5c31;&#x5df2;&#x7ecf;&#x51fa;&#x73b0;&#x5728;&#x773c;&#x524d;&#x3002;&#x6cbf;&#x7740;&#x62c9;&#x65af;&#x7ef4;&#x52a0;&#x65af;&#x5927;&#x9053;&#xff0c;&#x5927;&#x5927;&#x5c0f;&#x5c0f;&#x7684;&#x9152;&#x5e97;&#x3001;&#x9713;&#x8679;&#x706f;&#x724c;&#x548c;&#x5404;&#x5f0f;&#x5a31;&#x4e50;&#x8bbe;&#x65bd;&#x5171;&#x540c;&#x6784;&#x6210;&#x4e86;&#x8fd9;&#x5ea7;&#x57ce;&#x5e02;&#x72ec;&#x7279;&#x7684;&#x666f;&#x8c61;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;http://www.chuapp.com/article/291866.html&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/mqw7unzpl13g6zvlyzkcapi9s/&quot;&gt;https://gamesnews.top/zh/items/mqw7unzpl13g6zvlyzkcapi9s/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x65b0;&#x4f5c;&#x53d1;&#x552e;</category>
+      <pubDate>Wed, 23 Dec 2026 06:20:00 GMT</pubDate>
+      <guid isPermaLink="false">mqw7unzpl13g6zvlyzkcapi9s</guid>
+      <author>noreply@localhost (&#x89e6;&#x4e50;)</author>
+    </item>
+    <item>
+      <title><![CDATA[Cygames introduces “over-the-shoulder camera” requirement for online Shadowverse: World Beyond tournament as part of AI cheating countermeasures]]></title>
+      <link>https://gamesnews.top/zh/items/oi7zsbfjlg5md0bqbscdxmy5m/</link>
+      <description>&lt;p&gt;Shadowverse: Worlds Beyond developer Cygames released a statement regarding AI-assisted play on December 9&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://automaton-media.com/en/news/cygames-introduces-over-the-shoulder-camera-requirement-for-online-shadowverse-world-beyond-tournament-as-part-of-ai-cheating-countermeasures/&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/oi7zsbfjlg5md0bqbscdxmy5m/&quot;&gt;https://gamesnews.top/zh/items/oi7zsbfjlg5md0bqbscdxmy5m/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x884c;&#x4e1a;&#x4e0e;&#x8d5b;&#x4e8b;</category>
+      <pubDate>Wed, 23 Dec 2026 04:50:00 GMT</pubDate>
+      <guid isPermaLink="false">oi7zsbfjlg5md0bqbscdxmy5m</guid>
+      <author>noreply@localhost (Automaton West)</author>
+    </item>
+    <item>
+      <title><![CDATA[《异于天堂》试玩版38分钟演示]]></title>
+      <link>https://gamesnews.top/zh/items/ts9hlgycc1s7fwri9tmusmm6z/</link>
+      <description>&lt;p&gt;&#x300a;&#x5f02;&#x4e8e;&#x5929;&#x5802;&#x300b;&#x8bd5;&#x73a9;&#x7248;38&#x5206;&#x949f;&#x6f14;&#x793a; &#x5f02;&#x4e8e;&#x5929;&#x5802; &#x2022; 2026&#x5e74;12&#x6708;23&#x65e5; &#x8bd5;&#x73a9;&#x7248;&#x73b0;&#x5df2;&#x5728;&#x4e3b;&#x673a;&#x5e73;&#x53f0;&#x4e0a;&#x7ebf; &#x300a;&#x5f02;&#x4e8e;&#x5929;&#x5802;&#x300b;&#x662f;&#x4eba;&#x4e2d;&#x4e4b;&#x9f99;&#x5de5;&#x4f5c;&#x5ba4;&#x6253;&#x9020;&#x7684;&#x620f;&#x5267;&#x6027;&#x5192;&#x9669;&#x7c7b;&#x6e38;&#x620f;&#xff0c;&#x6e38;&#x620f;&#x8bb2;&#x8ff0;&#x4e86;&#x4e00;&#x4e2a;&#x65e0;&#x5904;&#x5b89;&#x8eab;&#x7684;&#x7537;&#x4eba;&#x4eec;&#xff0c;&#x4e3a;&#x4e86;&#x5bfb;&#x627e;&#x5f52;&#x5bbf;&#x800c;&#x6218;&#x6597;&#x4e86;50&#x5e74;&#x7684;&#x6545;&#x4e8b;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.ign.com.cn/stranger-than-heaven/64887/yi-yu-tian-tang-shi-wan-ban-38fen-zhong-yan-shi&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/ts9hlgycc1s7fwri9tmusmm6z/&quot;&gt;https://gamesnews.top/zh/items/ts9hlgycc1s7fwri9tmusmm6z/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x65b0;&#x4f5c;&#x53d1;&#x552e;</category>
+      <pubDate>Wed, 23 Dec 2026 04:25:16 GMT</pubDate>
+      <guid isPermaLink="false">ts9hlgycc1s7fwri9tmusmm6z</guid>
+      <author>noreply@localhost (IGN &#x4e2d;&#x56fd;)</author>
+    </item>
+    <item>
+      <title><![CDATA[Xbox Live全球大當機停擺6.5小時 主機、PC玩家全遭殃]]></title>
+      <link>https://gamesnews.top/zh/items/wt3hrpq4kyg483se8xlccq2ce/</link>
+      <description>&lt;p&gt;XBOX &#x4f3a;&#x670d;&#x5668;&#x5728;&#x53f0;&#x7063;&#x6642;&#x9593; 22 &#x65e5;&#x665a;&#x9593; 6 &#x9ede;&#x5de6;&#x53f3;&#xff0c;&#x767c;&#x751f;&#x5168;&#x7403;&#x4f3a;&#x670d;&#x5668;&#x9023;&#x7dda;&#x7570;&#x5e38;&#xff0c;&#x5c0e;&#x81f4;&#x6240;&#x6709;&#x4f9d;&#x8cf4; XBOX Live &#x7684;&#x670d;&#x52d9;&#x5168;&#x6578;&#x505c;&#x64fa;&#xff0c;&#x5fae;&#x8edf;&#x5728;&#x7d93;&#x904e;&#x8fd1; 7 &#x5c0f;&#x6642;&#x7684;&#x6436;&#x6551;&#x5f8c;&#xff0c;&#x624d;&#x7d42;&#x65bc;&#x6392;&#x9664;&#x554f;&#x984c;&#xff0c;&#x4e26;&#x5c07;&#x8087;&#x56e0;&#x6b78;&#x548e;&#x65bc;&#x932f;&#x8aa4;&#x7684;&#x6a5f;&#x623f;&#x540c;&#x6b65;&#x767c;&#x751f;&#x932f;&#x8aa4;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.4gamers.com.tw/news/detail/84158/xbox-live-crushhed-nearly-7-hours&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/wt3hrpq4kyg483se8xlccq2ce/&quot;&gt;https://gamesnews.top/zh/items/wt3hrpq4kyg483se8xlccq2ce/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x786c;&#x4ef6;&#x4e0e;&#x5e73;&#x53f0;</category>
+      <pubDate>Wed, 23 Dec 2026 03:33:57 GMT</pubDate>
+      <guid isPermaLink="false">wt3hrpq4kyg483se8xlccq2ce</guid>
+      <author>noreply@localhost (4Gamers)</author>
+    </item>
+    <item>
+      <title><![CDATA[《智龙迷城》系列最新作《TASK BAR & DRAGONS》今日开启 Steam 抢先体验]]></title>
+      <link>https://gamesnews.top/zh/items/itp3enh3jpkeflfy4jfhabep8/</link>
+      <description>&lt;p&gt;&#x6e38;&#x620f;&#x516c;&#x53f8; GungHo Online Entertainment &#x4eca;&#x65e5;&#x5ba3;&#x5e03;&#xff0c;&#x300a;&#x667a;&#x9f99;&#x8ff7;&#x57ce;&#x300b;&#x7cfb;&#x5217;&#x6700;&#x65b0;&#x4f5c;&#x3001;Steam &#x5e73;&#x53f0;&#x684c;&#x9762;&#x5e38;&#x9a7b;&#x578b;&#x653e;&#x7f6e;&#x7c7b;&#x9632;&#x5fa1;&#x6e38;&#x620f;&#x300a;TASK BAR &amp;amp; DRAGONS&#x300b;&#x5df2;&#x4e8e;2026&#x5e74;12&#x6708;23&#x65e5;&#xff08;&#x5468;&#x4e09;&#xff09;&#x5f00;&#x542f;&#x62a2;&#x5148;&#x4f53;&#x9a8c;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.gcores.com/articles/223884&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/itp3enh3jpkeflfy4jfhabep8/&quot;&gt;https://gamesnews.top/zh/items/itp3enh3jpkeflfy4jfhabep8/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x65b0;&#x4f5c;&#x53d1;&#x552e;</category>
+      <pubDate>Wed, 23 Dec 2026 03:25:36 GMT</pubDate>
+      <guid isPermaLink="false">itp3enh3jpkeflfy4jfhabep8</guid>
+      <author>noreply@localhost (&#x673a;&#x6838;)</author>
+    </item>
+    <item>
+      <title><![CDATA[Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today]]></title>
+      <link>https://gamesnews.top/zh/items/jzhu7cljhyomtkvftinp9guym/</link>
+      <description>&lt;p&gt;Hi everyone!&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/jzhu7cljhyomtkvftinp9guym/&quot;&gt;https://gamesnews.top/zh/items/jzhu7cljhyomtkvftinp9guym/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x65b0;&#x4f5c;&#x53d1;&#x552e;</category>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">jzhu7cljhyomtkvftinp9guym</guid>
+      <author>noreply@localhost (PlayStation.Blog)</author>
+    </item>
+    <item>
+      <title><![CDATA[FTC 联合宾夕法尼亚州和犹他州起诉 Roblox，指控其儿童安全保护不力]]></title>
+      <link>https://gamesnews.top/zh/items/o1bk838voecfv5u45q1u77zn9/</link>
+      <description>&lt;p&gt;&#x7f8e;&#x56fd;&#x8054;&#x90a6;&#x8d38;&#x6613;&#x59d4;&#x5458;&#x4f1a;&#xff08;FTC&#xff09;&#x4e0e;&#x5bbe;&#x5915;&#x6cd5;&#x5c3c;&#x4e9a;&#x5dde;&#x3001;&#x72b9;&#x4ed6;&#x5dde;&#x5171;&#x540c;&#x8d77;&#x8bc9; Roblox&#xff0c;&#x6307;&#x63a7;&#x5176;&#x672a;&#x80fd;&#x4fdd;&#x62a4;&#x5e73;&#x53f0;&#x513f;&#x7ae5;&#x514d;&#x53d7;&#x4fb5;&#x5bb3;&#xff0c;&#x5e76;&#x5728;&#x5b89;&#x5168;&#x4fdd;&#x62a4;&#x63aa;&#x65bd;&#x4e0a;&#x6b3a;&#x9a97;&#x5bb6;&#x957f;&#x548c;&#x7528;&#x6237;&#xff0c;&#x8fd8;&#x8fdd;&#x53cd;&#x4e86;&#x300a;&#x513f;&#x7ae5;&#x5728;&#x7ebf;&#x9690;&#x79c1;&#x4fdd;&#x62a4;&#x89c4;&#x5219;&#x300b;&#xff08;COPPA&#xff09;&#x53ca;&#x591a;&#x9879;&#x5dde;&#x6cd5;&#x5f8b;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/o1bk838voecfv5u45q1u77zn9/&quot;&gt;https://gamesnews.top/zh/items/o1bk838voecfv5u45q1u77zn9/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x884c;&#x4e1a;&#x4e0e;&#x8d5b;&#x4e8b;</category>
+      <pubDate>Tue, 22 Dec 2026 19:57:44 GMT</pubDate>
+      <guid isPermaLink="false">o1bk838voecfv5u45q1u77zn9</guid>
+      <author>noreply@localhost (PC Gamer)</author>
+    </item>
+    <item>
+      <title><![CDATA[xQc直播尝试用AI仿制《Basement to the Sky》，部分独立开发者不再发布试玩版]]></title>
+      <link>https://gamesnews.top/zh/items/uygo6w8prmj6keue9blycymei/</link>
+      <description>&lt;p&gt;&#x4e3b;&#x64ad; xQc &#x5728;&#x76f4;&#x64ad;&#x4e2d;&#x6d4f;&#x89c8;&#x300a;Basement to the Sky&#x300b;&#x7684; Steam &#x9875;&#x9762;&#x540e;&#xff0c;&#x5c1d;&#x8bd5;&#x7528; AI &#x63d0;&#x793a;&#x751f;&#x6210;&#x4e00;&#x6b3e;&#x81ea;&#x5df1;&#x7684;&#x4e1a;&#x4f59;&#x706b;&#x7bad;&#x5de5;&#x7a0b;&#x6e38;&#x620f;&#x3002;&#x8be5;&#x4f5c;&#x5f00;&#x53d1;&#x8005;&#x968f;&#x540e;&#x5728; Reddit &#x8868;&#x793a;&#xff0c;&#x6e38;&#x620f;&#x521b;&#x610f;&#x4e0d;&#x53d7;&#x7248;&#x6743;&#x4fdd;&#x62a4;&#xff0c;&#x6cd5;&#x5f8b;&#x4e0a;&#x65e0;&#x80fd;&#x4e3a;&#x529b;&#xff0c;&#x4f46;&#x516c;&#x5f00;&#x8bd5;&#x73a9;&#x7248;&#x53ef;&#x80fd;&#x5728;&#x4e0a;&#x7ebf;&#x524d;&#x88ab;&#x62e5;&#x6709;&#x6570;&#x767e;&#x4e07;&#x89c2;&#x4f17;&#x7684;&#x4e3b;&#x64ad;&#x7528; AI &#x514b;&#x9686;&#xff0c;&#x8fd9;&#x4ee4;&#x4eba;&#x6cae;&#x4e27;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/uygo6w8prmj6keue9blycymei/&quot;&gt;https://gamesnews.top/zh/items/uygo6w8prmj6keue9blycymei/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x8bc4;&#x6d4b;&#x4e0e;&#x6df1;&#x5ea6;</category>
+      <pubDate>Tue, 22 Dec 2026 18:40:04 GMT</pubDate>
+      <guid isPermaLink="false">uygo6w8prmj6keue9blycymei</guid>
+      <author>noreply@localhost (PC Gamer)</author>
+    </item>
+    <item>
+      <title><![CDATA[《鸣潮》规模最大的 4.0 更新上线 PS5，加入免费机甲与水下区域]]></title>
+      <link>https://gamesnews.top/zh/items/zyc1x0ea8ba1n982d28pnbuvw/</link>
+      <description>&lt;p&gt;&#x300a;&#x9e23;&#x6f6e;&#x300b;4.0 &#x5927;&#x578b;&#x66f4;&#x65b0;&#x300c;Embers of the Everbright&#x300d;&#x5df2;&#x5728; PS5 &#x4e0a;&#x7ebf;&#xff0c;&#x5b98;&#x65b9;&#x79f0;&#x8fd9;&#x662f;&#x6e38;&#x620f;&#x89c4;&#x6a21;&#x6700;&#x5927;&#x7684;&#x4e00;&#x6b21;&#x66f4;&#x65b0;&#xff0c;&#x5e76;&#x5f00;&#x542f;&#x88ab;&#x79f0;&#x4e3a;&#x300c;Chapter of the Year&#x300d;&#x7684; 2027 &#x5e74;&#x5168;&#x5e74;&#x6545;&#x4e8b;&#x7ebf;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.pushsquare.com/news/2026/12/wuthering-waves-biggest-ever-update-with-iron-man-gameplay-is-out-on-ps5-now&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/zyc1x0ea8ba1n982d28pnbuvw/&quot;&gt;https://gamesnews.top/zh/items/zyc1x0ea8ba1n982d28pnbuvw/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x7248;&#x672c;&#x66f4;&#x65b0;&#x4e0e; DLC</category>
+      <pubDate>Tue, 22 Dec 2026 18:30:00 GMT</pubDate>
+      <guid isPermaLink="false">zyc1x0ea8ba1n982d28pnbuvw</guid>
+      <author>noreply@localhost (Push Square)</author>
+    </item>
+    <item>
+      <title><![CDATA[因担心 AI 克隆取消试玩版，《Drunken Goddess Reflux》两周销量突破 300 万份]]></title>
+      <link>https://gamesnews.top/zh/items/pmoalboq2ohij8sf1dnnbh0g1/</link>
+      <description>&lt;p&gt;&#x5f00;&#x53d1;&#x5546; Fuyuki Hayashi &#x5728; Steam &#x66f4;&#x65b0;&#x4e2d;&#x5ba3;&#x5e03;&#xff0c;&#x300a;Drunken Goddess Reflux&#x300b;&#x53d1;&#x552e;&#x4e24;&#x5468;&#x7d2f;&#x8ba1;&#x9500;&#x91cf;&#x7a81;&#x7834; 300 &#x4e07;&#x4efd;&#x3002;&#x8be5;&#x4f5c;&#x539f;&#x5b9a; 10 &#x6708; 19 &#x65e5;&#x63a8;&#x51fa;&#x8bd5;&#x73a9;&#x7248;&#xff0c;&#x56e0;&#x62c5;&#x5fc3;&#x88ab; AI &#x514b;&#x9686;&#x800c;&#x4e34;&#x65f6;&#x53d6;&#x6d88;&#xff0c;&#x6539;&#x529e;&#x8bbe;&#x6709;&#x53c2;&#x4e0e;&#x8981;&#x6c42;&#x7684;&#x5c01;&#x95ed;&#x6d4b;&#x8bd5;&#x3002;&#x6e38;&#x620f;&#x53d1;&#x552e;&#x65f6; Steam &#x540c;&#x65f6;&#x5728;&#x7ebf;&#x73a9;&#x5bb6;&#x4e00;&#x5ea6;&#x8d85;&#x8fc7; 12.8 &#x4e07;&#xff0c;&#x76ee;&#x524d;&#x4ecd;&#x7559;&#x5728; Steam &#x524d;&#x767e;&#x540d;&#x699c;&#x5355;&#xff0c;&#x5728;&#x7ebf;&#x4eba;&#x6570;&#x8d85;&#x8fc7; 2.1 &#x4e07;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/pmoalboq2ohij8sf1dnnbh0g1/&quot;&gt;https://gamesnews.top/zh/items/pmoalboq2ohij8sf1dnnbh0g1/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x884c;&#x4e1a;&#x4e0e;&#x8d5b;&#x4e8b;</category>
+      <pubDate>Tue, 22 Dec 2026 17:32:35 GMT</pubDate>
+      <guid isPermaLink="false">pmoalboq2ohij8sf1dnnbh0g1</guid>
+      <author>noreply@localhost (PC Gamer)</author>
+    </item>
+    <item>
+      <title><![CDATA[Epic Games Store《Dungeon Clawler》24小时限免 领取后可永久保留]]></title>
+      <link>https://gamesnews.top/zh/items/xghw2kdrvrvu8kak7l17d8ntu/</link>
+      <description>&lt;p&gt;Epic Games Store &#x5723;&#x8bde;&#x6bcf;&#x65e5;&#x795e;&#x79d8;&#x9650;&#x514d;&#x4eca;&#xff08;23&#xff09;&#x65e5;&#x9001;&#x51fa;&#x745e;&#x58eb;&#x72ec;&#x7acb;&#x56e2;&#x961f; Stray Fawn Studio &#x5f00;&#x53d1;&#x7684;&#x300a;Dungeon Clawler&#x300b;&#xff0c;24 &#x5c0f;&#x65f6;&#x5185;&#x9886;&#x53d6;&#x540e;&#x53ef;&#x6c38;&#x4e45;&#x4fdd;&#x5b58;&#x81f3; EGS &#x6536;&#x85cf;&#x5e93;&#xff0c;&#x6d3b;&#x52a8;&#x622a;&#x81f3;&#x53f0;&#x6e7e;&#x65f6;&#x95f4; 12 &#x6708; 24 &#x65e5;&#x51cc;&#x6668; 00:00&#x3002;&#x672c;&#x4f5c;&#x7ed3;&#x5408;&#x5939;&#x5a03;&#x5a03;&#x673a;&#x4e0e; Roguelike &#x724c;&#x7ec4;&#x6784;&#x7b51;&#xff0c;&#x73a9;&#x5bb6;&#x7684;&#x724c;&#x7ec4;&#x4f1a;&#x53d8;&#x6210;&#x673a;&#x53f0;&#x91cc;&#x7684;&#x9053;&#x5177;&#xff0c;&#x6218;&#x6597;&#x4e2d;&#x9700;&#x9760;&#x722a;&#x5b50;&#x5939;&#x51fa;&#x6b66;&#x5668;&#x3001;&#x76fe;&#x724c;&#x4e0e;&#x9053;&#x5177;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.4gamers.com.tw/news/detail/84151/dungeon-clawler-is-free-to-keep-on-epic-games-store-for-24hr&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/xghw2kdrvrvu8kak7l17d8ntu/&quot;&gt;https://gamesnews.top/zh/items/xghw2kdrvrvu8kak7l17d8ntu/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x4f18;&#x60e0;&#x4e0e;&#x8ba2;&#x9605;</category>
+      <pubDate>Tue, 22 Dec 2026 16:47:39 GMT</pubDate>
+      <guid isPermaLink="false">xghw2kdrvrvu8kak7l17d8ntu</guid>
+      <author>noreply@localhost (4Gamers)</author>
+    </item>
+    <item>
+      <title><![CDATA[NC宣布《永恒之塔》北美服务器将于明年1月4日关闭]]></title>
+      <link>https://gamesnews.top/zh/items/jbl0gttwiuccidlmtp9av6fi6/</link>
+      <description>&lt;p&gt;NC&#x5ba3;&#x5e03;&#x5c06;&#x4e8e;&#x660e;&#x5e74;1&#x6708;4&#x65e5;&#x5173;&#x95ed;&#x300a;&#x6c38;&#x6052;&#x4e4b;&#x5854;&#x300b;&#x5317;&#x7f8e;&#x670d;&#x52a1;&#x5668;&#xff0c;&#x6d89;&#x53ca;Classic&#x3001;Retail&#x4e0e;Reforged&#x670d;&#x52a1;&#x5668;&#x3002;&#x5b98;&#x65b9;&#x5df2;&#x5173;&#x95ed;&#x6e38;&#x620f;&#x5185;&#x5546;&#x5e97;&#xff0c;&#x5e76;&#x5c06;&#x9000;&#x8fd8;&#x4eca;&#x5e74;10&#x6708;20&#x65e5;&#x81f3;&#x4eca;&#x7684;&#x6240;&#x6709;&#x771f;&#x5b9e;&#x8d27;&#x5e01;&#x8d2d;&#x4e70;&#xff0c;&#x540c;&#x65f6;&#x4e3a;&#x7559;&#x5b88;&#x73a9;&#x5bb6;&#x63d0;&#x4f9b;&#x4e00;&#x6b21;&#x6027;&#x53ca;&#x6bcf;&#x65e5;&#x5956;&#x52b1;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/jbl0gttwiuccidlmtp9av6fi6/&quot;&gt;https://gamesnews.top/zh/items/jbl0gttwiuccidlmtp9av6fi6/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x7248;&#x672c;&#x66f4;&#x65b0;&#x4e0e; DLC</category>
+      <pubDate>Tue, 22 Dec 2026 16:04:34 GMT</pubDate>
+      <guid isPermaLink="false">jbl0gttwiuccidlmtp9av6fi6</guid>
+      <author>noreply@localhost (PC Gamer)</author>
+    </item>
+    <item>
+      <title><![CDATA[《SD鋼彈 G世代 永恆》公布新年限定 UR 轉蛋與 2027 年初更新路線圖]]></title>
+      <link>https://gamesnews.top/zh/items/fplgz9qj96qpcvse8pfebbbbi/</link>
+      <description>&lt;p&gt;&#x300a;SD&#x92fc;&#x5f48; G&#x4e16;&#x4ee3; &#x6c38;&#x6046;&#x300b;&#x71df;&#x904b;&#x5718;&#x968a;&#x516c;&#x5e03; 12 &#x6708; 31 &#x65e5;&#x65b0;&#x5e74;&#x8f49;&#x86cb;&#x8207; 2027 &#x5e74; 1 &#x81f3; 3 &#x6708;&#x66f4;&#x65b0;&#x8def;&#x7dda;&#x5716;&#xff0c;&#x65b0;&#x5e74;&#x8f49;&#x86cb;&#x5c07;&#x63a8;&#x51fa; 3 &#x67b6;&#x9650;&#x5b9a; UR &#x55ae;&#x4f4d;&#xff0c;&#x5305;&#x542b;&#x547d;&#x904b;&#x92fc;&#x5f48; SpecII&#xff08;EX&#xff09;&#x3001;G-&#x81ea;&#x6211;&#xff08;&#x5b8c;&#x7f8e;&#x80cc;&#x5305;&#xff09;&#xff08;EX&#xff09;&#x8207;&#x514b;&#x5df4;&#x8fe6;&#x529b;&#xff08;EX&#xff09;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.4gamers.com.tw/news/detail/84148/sd-gundam-g-generation-eternal-destiny-specii&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/fplgz9qj96qpcvse8pfebbbbi/&quot;&gt;https://gamesnews.top/zh/items/fplgz9qj96qpcvse8pfebbbbi/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x7248;&#x672c;&#x66f4;&#x65b0;&#x4e0e; DLC</category>
+      <pubDate>Tue, 22 Dec 2026 13:27:46 GMT</pubDate>
+      <guid isPermaLink="false">fplgz9qj96qpcvse8pfebbbbi</guid>
+      <author>noreply@localhost (4Gamers)</author>
+    </item>
+    <item>
+      <title><![CDATA[东方仙诡MMO《七界梦谭》定档2027年1月8日公测，同步上线PC、iOS、安卓及鸿蒙]]></title>
+      <link>https://gamesnews.top/zh/items/fgvyrhwweugf0hm58qs6ivvw5/</link>
+      <description>&lt;p&gt;&#x98de;&#x5149;&#x9601;&#x5de5;&#x4f5c;&#x5ba4;&#x7814;&#x53d1;&#x3001;&#x7d2b;&#x9f99;&#x6e38;&#x620f;&#x8054;&#x5408;&#x53d1;&#x884c;&#x7684;&#x4e1c;&#x65b9;&#x4ed9;&#x8be1;MMO&#x300a;&#x4e03;&#x754c;&#x68a6;&#x8c2d;&#x300b;&#xff08;&#x66fe;&#x7528;&#x540d;&#x300a;&#x4ee3;&#x53f7;&#x754c;&#x300b;&#xff09;&#x5ba3;&#x5e03;&#x5c06;&#x4e8e;2027&#x5e74;1&#x6708;8&#x65e5;&#x540c;&#x6b65;&#x4e0a;&#x7ebf;PC&#x3001;iOS&#x3001;&#x5b89;&#x5353;&#x53ca;&#x9e3f;&#x8499;&#x5e73;&#x53f0;&#x3002;&#x5168;&#x5e73;&#x53f0;&#x9884;&#x7ea6;&#x91cf;&#x5df2;&#x7a81;&#x7834;&#x4e24;&#x5343;&#x4e07;&#x3002;&#x8be5;&#x4f5c;&#x6b64;&#x524d;&#x5386;&#x7ecf;&#x56db;&#x8f6e;&#x6d4b;&#x8bd5;&#xff0c;&#x4e09;&#x6d4b;&#x671f;&#x95f4;&#x90e8;&#x5206;&#x73a9;&#x6cd5;&#x809d;&#x5ea6;&#x4e0e;&#x517b;&#x6210;&#x8d1f;&#x62c5;&#x5f15;&#x53d1;&#x73a9;&#x5bb6;&#x4e89;&#x8bae;&#xff0c;&#x9879;&#x76ee;&#x7ec4;&#x63d0;&#x524d;&#x7ed3;&#x675f;&#x6d4b;&#x8bd5;&#x6295;&#x5165;&#x8c03;&#x4f18;&#xff0c;&#x5e76;&#x5728;&#x5317;&#x4e0a;&#x5e7f;&#x4e3e;&#x529e;&#x7ebf;&#x4e0b;&#x5171;&#x7814;&#x4f1a;&#x542c;&#x53d6;&#x53cd;&#x9988;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.yystv.cn/p/14799&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/fgvyrhwweugf0hm58qs6ivvw5/&quot;&gt;https://gamesnews.top/zh/items/fgvyrhwweugf0hm58qs6ivvw5/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x65b0;&#x4f5c;&#x53d1;&#x552e;</category>
+      <pubDate>Tue, 22 Dec 2026 12:20:00 GMT</pubDate>
+      <guid isPermaLink="false">fgvyrhwweugf0hm58qs6ivvw5</guid>
+      <author>noreply@localhost (&#x6e38;&#x7814;&#x793e;)</author>
+    </item>
+    <item>
+      <title><![CDATA[《十字军之王3》三大 Mod 团队公开反对 Paradox 使用生成式 AI]]></title>
+      <link>https://gamesnews.top/zh/items/umrufbg4e9qestvj9ok0p9fh6/</link>
+      <description>&lt;p&gt;&#x4e09;&#x652f;&#x300a;&#x5341;&#x5b57;&#x519b;&#x4e4b;&#x738b;3&#x300b;&#x5927;&#x4fee; Mod &#x56e2;&#x961f;&#x516c;&#x5f00;&#x53cd;&#x5bf9; Paradox &#x4f7f;&#x7528;&#x751f;&#x6210;&#x5f0f; AI&#xff0c;&#x5e76;&#x5bf9;&#x662f;&#x5426;&#x7ee7;&#x7eed;&#x517c;&#x5bb9;&#x5b98;&#x65b9;&#x66f4;&#x65b0;&#x505a;&#x51fa;&#x4e0d;&#x540c;&#x9009;&#x62e9;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.ign.com/articles/crusader-kings-3-overhaul-devs-no-ai&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/umrufbg4e9qestvj9ok0p9fh6/&quot;&gt;https://gamesnews.top/zh/items/umrufbg4e9qestvj9ok0p9fh6/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x884c;&#x4e1a;&#x4e0e;&#x8d5b;&#x4e8b;</category>
+      <pubDate>Tue, 22 Dec 2026 12:03:08 GMT</pubDate>
+      <guid isPermaLink="false">umrufbg4e9qestvj9ok0p9fh6</guid>
+      <author>noreply@localhost (IGN)</author>
+    </item>
+    <item>
+      <title><![CDATA[《魔兽世界：Forever》评测：新区域与副本扩充经典，部分新系统仍需打磨]]></title>
+      <link>https://gamesnews.top/zh/items/tt6vjk937sbcqh7agcawazqm8/</link>
+      <description>&lt;p&gt;Eurogamer &#x53d1;&#x5e03;&#x300a;&#x9b54;&#x517d;&#x4e16;&#x754c;&#xff1a;Forever&#x300b;&#x8bc4;&#x6d4b;&#xff0c;&#x4f5c;&#x8005;&#x5728;&#x6e38;&#x620f;&#x4e0a;&#x7ebf;&#x4e0d;&#x5230;&#x4e24;&#x5468;&#x5185;&#x5347;&#x81f3; 60 &#x7ea7;&#xff0c;&#x5e76;&#x4f53;&#x9a8c;&#x4e09;&#x4e2a;&#x65b0;&#x533a;&#x57df;&#x3001;&#x4e5d;&#x4e2a;&#x65b0;&#x526f;&#x672c;&#x4e0e;&#x56e2;&#x961f;&#x526f;&#x672c;&#xff0c;&#x8ba4;&#x4e3a;&#x65b0;&#x5185;&#x5bb9;&#x6269;&#x5145;&#x4e86;&#x7ecf;&#x5178;&#x7248;&#x672c;&#x3002;&#x8bc4;&#x6d4b;&#x8ba4;&#x4e3a;&#x65b0;&#x4ea4;&#x6613;&#x9635;&#x8425;&#x3001;&#x8425;&#x706b;&#x52a0;&#x6210;&#x4e0e; Legacy &#x7cfb;&#x7edf;&#x6548;&#x679c;&#x6709;&#x9650;&#xff0c;Legacy &#x53ef;&#x6295;&#x5165;&#x7684;&#x6709;&#x6548;&#x70b9;&#x6570;&#x4e0a;&#x9650;&#x4e3a; 16&#xff0c;&#x524a;&#x5f31;&#x4e86;&#x957f;&#x671f;&#x76ee;&#x6807;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.eurogamer.net/world-of-warcraft-forever-review&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/tt6vjk937sbcqh7agcawazqm8/&quot;&gt;https://gamesnews.top/zh/items/tt6vjk937sbcqh7agcawazqm8/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x8bc4;&#x6d4b;&#x4e0e;&#x6df1;&#x5ea6;</category>
+      <pubDate>Tue, 22 Dec 2026 12:00:20 GMT</pubDate>
+      <guid isPermaLink="false">tt6vjk937sbcqh7agcawazqm8</guid>
+      <author>noreply@localhost (Eurogamer)</author>
+    </item>
+    <item>
+      <title><![CDATA[《明日方舟：终末地》开发者详解2.0版本 管理玩法转向聚落经营并让罗德岛回归]]></title>
+      <link>https://gamesnews.top/zh/items/cjpdjo8gj01czfs0w5xgqehql/</link>
+      <description>&lt;p&gt;&#x300a;&#x660e;&#x65e5;&#x65b9;&#x821f;&#xff1a;&#x7ec8;&#x672b;&#x5730;&#x300b;&#x5f00;&#x53d1;&#x5546;&#x9e70;&#x89d2;&#x7f51;&#x7edc;&#x5728;&#x4e13;&#x8bbf;&#x4e2d;&#x8be6;&#x89e3;&#x5373;&#x5c06;&#x63a8;&#x51fa;&#x7684;2.0&#x7248;&#x672c;&#xff0c;&#x79f0;&#x5176;&#x4e3a;&#x4e00;&#x6b21;&#x201c;&#x53d8;&#x9769;&#x6027;&#x201d;&#x66f4;&#x65b0;&#x3002;2.0&#x5c06;&#x52a0;&#x5165;&#x65b0;&#x533a;&#x57df;Gypsosia&#xff0c;&#x7ba1;&#x7406;&#x73a9;&#x6cd5;&#x4ece;&#x590d;&#x6742;&#x751f;&#x4ea7;&#x7ebf;&#x8f6c;&#x5411;&#x4eba;&#x53e3;&#x589e;&#x957f;&#x3001;&#x8d44;&#x6e90;&#x5206;&#x914d;&#x4e0e;&#x805a;&#x843d;&#x53d1;&#x5c55;&#xff0c;&#x5e76;&#x8ba9;&#x7f57;&#x5fb7;&#x5c9b;&#x91cd;&#x56de;&#x6545;&#x4e8b;&#x4e2d;&#x5fc3;&#x3002;&#x7248;&#x672c;&#x8fd8;&#x8ba1;&#x5212;&#x52a0;&#x5165;&#x56db;&#x5f20;&#x65b0;&#x5730;&#x56fe;&#x3001;&#x65b0;&#x63a2;&#x7d22;&#x80fd;&#x529b;&#x3001;&#x66f4;&#x6613;&#x4e0a;&#x624b;&#x7684;&#x7ba1;&#x7406;&#x6a21;&#x62df;&#x6a21;&#x5f0f;&#xff0c;&#x4ee5;&#x53ca;Shattered Protocol&#x548c;Rhodes Island Deck Defense&#x7b49;&#x65b0;&#x6218;&#x6597;&#x6d3b;&#x52a8;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.videogameschronicle.com/features/arknights-endfield-devs-on-how-theyre-expanding-and-rethinking-gameplay-with-version-2-0/&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/cjpdjo8gj01czfs0w5xgqehql/&quot;&gt;https://gamesnews.top/zh/items/cjpdjo8gj01czfs0w5xgqehql/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x8bc4;&#x6d4b;&#x4e0e;&#x6df1;&#x5ea6;</category>
+      <pubDate>Tue, 22 Dec 2026 11:31:04 GMT</pubDate>
+      <guid isPermaLink="false">cjpdjo8gj01czfs0w5xgqehql</guid>
+      <author>noreply@localhost (Video Games Chronicle)</author>
+    </item>
+    <item>
+      <title><![CDATA[Epic 更新服务条款，禁止以《Fortnite》和《Fall Guys》内容训练生成式 AI]]></title>
+      <link>https://gamesnews.top/zh/items/monk5qzxceaft5cdtaf4e6nig/</link>
+      <description>&lt;p&gt;Epic Games &#x53d1;&#x5e03;&#x65b0;&#x7684;&#x670d;&#x52a1;&#x6761;&#x6b3e;&#xff0c;&#x7981;&#x6b62;&#x5c06;&#x300a;Fortnite&#x300b;&#x300a;Fall Guys&#x300b;&#x7b49;&#x6e38;&#x620f;&#x4e2d;&#x7684;&#x4ee3;&#x7801;&#x6216;&#x5185;&#x5bb9;&#x7528;&#x4f5c;&#x751f;&#x6210;&#x5f0f; AI &#x7684;&#x8bad;&#x7ec3;&#x6216;&#x63d0;&#x793a;&#x8f93;&#x5165;&#xff0c;&#x6761;&#x6b3e;&#x5c06;&#x4e8e; 1 &#x6708;&#x751f;&#x6548;&#x3002;&lt;/p&gt;
+&lt;p&gt;&#x1f517; &lt;a href=&quot;https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training&quot;&gt;&#x9605;&#x8bfb;&#x539f;&#x6587;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;via GAMESNEWS &#xb7; &lt;a href=&quot;https://gamesnews.top/zh/items/monk5qzxceaft5cdtaf4e6nig/&quot;&gt;https://gamesnews.top/zh/items/monk5qzxceaft5cdtaf4e6nig/&lt;/a&gt;&lt;/p&gt;</description>
+      <category>&#x884c;&#x4e1a;&#x4e0e;&#x8d5b;&#x4e8b;</category>
+      <pubDate>Tue, 22 Dec 2026 11:07:10 GMT</pubDate>
+      <guid isPermaLink="false">monk5qzxceaft5cdtaf4e6nig</guid>
+      <author>noreply@localhost (Eurogamer)</author>
+    </item>
+  </channel>
+</rss>
